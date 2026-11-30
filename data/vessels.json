@@ -1,212 +1,206 @@
 {
-  "updated_at": "2026-11-28T04:58:01Z",
-  "count": 2556,
+  "updated_at": "2026-11-30T23:42:15Z",
+  "count": 2583,
   "vessels": [
     {
-      "mmsi": "367131000",
-      "name": "ALASKA",
-      "lat": 29.7483,
-      "lon": -93.8942,
+      "mmsi": "477997158",
+      "name": "PORT WORKS 5",
+      "lat": 22.3235,
+      "lon": 114.1415,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 15,
+      "last_update": "2026-11-30 23:41:28.11810519 +0000 UTC"
+    },
+    {
+      "mmsi": "428009088",
+      "name": "DANCHOR X",
+      "lat": 32.8208,
+      "lon": 35.0071,
       "sog": 102.3,
       "cog": 360,
       "nav_status": 5,
-      "last_update": "2026-11-28 04:56:48.64471917 +0000 UTC",
-      "ship_type": 33,
-      "destination": "PORT ARTHUR, TX"
+      "last_update": "2026-11-30 23:41:28.698267617 +0000 UTC"
     },
     {
-      "mmsi": "210588000",
-      "name": "LEDRA PRIDE",
-      "lat": 34.6452,
-      "lon": 33.0179,
+      "mmsi": "338449112",
+      "name": "BAYWATCH 21",
+      "lat": 33.9712,
+      "lon": -118.4467,
       "sog": 102.3,
       "cog": 360,
-      "nav_status": 8,
-      "last_update": "2026-11-28 04:56:51.055389958 +0000 UTC",
-      "ship_type": 52,
-      "destination": "CYLIM"
+      "nav_status": 15,
+      "last_update": "2026-11-30 23:41:43.167161375 +0000 UTC"
     },
     {
-      "mmsi": "503201330",
-      "name": "RUWI",
-      "lat": -34.8371,
-      "lon": 138.508,
-      "sog": 102.3,
-      "cog": 360,
-      "nav_status": 0,
-      "last_update": "2026-11-28 04:56:56.308027735 +0000 UTC"
-    },
-    {
-      "mmsi": "211652800",
-      "name": "LAUENBURG",
-      "lat": 53.37,
-      "lon": 10.5541,
-      "sog": 102.3,
-      "cog": 360,
-      "nav_status": 0,
-      "last_update": "2026-11-28 04:56:56.316359002 +0000 UTC"
-    },
-    {
-      "mmsi": "244120000",
-      "name": "ANTEOS",
-      "lat": 52.0991,
-      "lon": 4.2627,
+      "mmsi": "319192300",
+      "name": "DESTINATION",
+      "lat": 26.1218,
+      "lon": -80.1076,
       "sog": 102.3,
       "cog": 360,
       "nav_status": 5,
-      "last_update": "2026-11-28 04:57:08.004144867 +0000 UTC"
+      "last_update": "2026-11-30 23:41:48.928936655 +0000 UTC"
     },
     {
-      "mmsi": "205599090",
-      "name": "OMERTA",
-      "lat": 51.2803,
-      "lon": 4.2209,
+      "mmsi": "257863000",
+      "name": "ROSESUND",
+      "lat": 60.5311,
+      "lon": 4.8787,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 0,
+      "last_update": "2026-11-30 23:41:51.239426773 +0000 UTC"
+    },
+    {
+      "mmsi": "211337780",
+      "name": "ATALANTA",
+      "lat": 53.8988,
+      "lon": 11.4513,
       "sog": 102.3,
       "cog": 360,
       "nav_status": 5,
-      "last_update": "2026-11-28 04:57:11.380476099 +0000 UTC"
+      "last_update": "2026-11-30 23:41:59.388387459 +0000 UTC"
     },
     {
-      "mmsi": "257432460",
-      "name": "GJERT WILHELMSEN II",
-      "lat": 71.0381,
-      "lon": 27.8489,
-      "sog": 102.3,
-      "cog": 360,
-      "nav_status": 0,
-      "last_update": "2026-11-28 04:57:15.113174209 +0000 UTC"
-    },
-    {
-      "mmsi": "503745900",
-      "name": "EGS INDEPENDENCE",
-      "lat": -32.0641,
-      "lon": 115.7472,
-      "sog": 102.3,
-      "cog": 360,
-      "nav_status": 0,
-      "last_update": "2026-11-28 04:57:16.71113935 +0000 UTC"
-    },
-    {
-      "mmsi": "244090000",
-      "name": "SEMPER FIDELIS ZK-16",
-      "lat": 53.3304,
-      "lon": 6.9319,
-      "sog": 102.3,
-      "cog": 360,
-      "nav_status": 7,
-      "last_update": "2026-11-28 04:57:20.223244707 +0000 UTC",
-      "ship_type": 30,
-      "destination": "FISHING GROUNDS"
-    },
-    {
-      "mmsi": "210920000",
-      "name": "VTS PENTADAKTYLOS",
-      "lat": 34.7185,
-      "lon": 33.3178,
+      "mmsi": "244161000",
+      "name": "VICTORY",
+      "lat": 52.6553,
+      "lon": 5.636,
       "sog": 102.3,
       "cog": 360,
       "nav_status": 5,
-      "last_update": "2026-11-28 04:57:23.249446142 +0000 UTC"
+      "last_update": "2026-11-30 23:41:59.770379704 +0000 UTC"
     },
     {
-      "mmsi": "244374235",
-      "name": "NT 11 WATERTRAPPER",
-      "lat": 52.3995,
-      "lon": 4.8998,
-      "sog": 102.3,
-      "cog": 360,
+      "mmsi": "477385000",
+      "name": "UNIVERSAL MK2005",
+      "lat": 22.2918,
+      "lon": 114.1195,
+      "sog": 34.2,
+      "cog": 265.4,
+      "nav_status": 9,
+      "last_update": "2026-11-30 23:41:06.515093942 +0000 UTC"
+    },
+    {
+      "mmsi": "512000742",
+      "name": "CLIPPER 2",
+      "lat": -36.8549,
+      "lon": 174.9216,
+      "sog": 31.4,
+      "cog": 128,
       "nav_status": 0,
-      "last_update": "2026-11-28 04:57:38.688972435 +0000 UTC"
+      "last_update": "2026-11-30 23:41:11.389440843 +0000 UTC"
     },
     {
-      "mmsi": "244060739",
-      "name": "NOVA",
-      "lat": 52.458,
-      "lon": 5.8242,
-      "sog": 102.3,
-      "cog": 360,
-      "nav_status": 5,
-      "last_update": "2026-11-28 04:57:44.167438399 +0000 UTC"
-    },
-    {
-      "mmsi": "248015000",
-      "name": "SAINT JOHN PAUL II",
-      "lat": 36.3982,
-      "lon": 14.6652,
-      "sog": 28.4,
-      "cog": 15,
+      "mmsi": "368013770",
+      "name": "COMMODORE",
+      "lat": 40.4341,
+      "lon": -74.0106,
+      "sog": 31.2,
+      "cog": 340.7,
       "nav_status": 0,
-      "last_update": "2026-11-28 04:57:02.242935237 +0000 UTC"
+      "last_update": "2026-11-30 23:41:17.577781507 +0000 UTC"
     },
     {
-      "mmsi": "244780375",
-      "name": "LYNX (PILOTS)",
-      "lat": 51.9954,
-      "lon": 4.019,
-      "sog": 22.7,
-      "cog": 114,
+      "mmsi": "512000425",
+      "name": "WANDERER",
+      "lat": -36.8414,
+      "lon": 174.7947,
+      "sog": 25.3,
+      "cog": 104.6,
       "nav_status": 0,
-      "last_update": "2026-11-28 04:57:05.232914199 +0000 UTC"
+      "last_update": "2026-11-30 23:41:23.42693028 +0000 UTC"
     },
     {
-      "mmsi": "503106810",
-      "name": "CLONTARF",
-      "lat": -33.838,
-      "lon": 151.2659,
-      "sog": 22.5,
-      "cog": 42.8,
+      "mmsi": "512000465",
+      "name": "DISCOVERY 5",
+      "lat": -36.7859,
+      "lon": 174.9385,
+      "sog": 24.1,
+      "cog": 249,
       "nav_status": 0,
-      "last_update": "2026-11-28 04:57:08.293645907 +0000 UTC"
+      "last_update": "2026-11-30 23:41:12.927512192 +0000 UTC"
     },
     {
-      "mmsi": "247383400",
-      "name": "ECO BARCELONA",
-      "lat": 43.5925,
-      "lon": 9.8956,
-      "sog": 21.9,
-      "cog": 319.3,
+      "mmsi": "368441690",
+      "name": "FEDERAL HILL",
+      "lat": 39.1756,
+      "lon": -76.439,
+      "sog": 21.4,
+      "cog": 281.2,
       "nav_status": 0,
-      "last_update": "2026-11-28 04:56:52.234416401 +0000 UTC"
+      "last_update": "2026-11-30 23:41:36.284332623 +0000 UTC"
     },
     {
-      "mmsi": "247546000",
-      "name": "ISOLA DI PROCIDA",
-      "lat": 40.7853,
-      "lon": 14.2735,
-      "sog": 21.2,
-      "cog": 177.5,
+      "mmsi": "503487200",
+      "name": "INVESTIGATOR 2",
+      "lat": -34.8461,
+      "lon": 138.4629,
+      "sog": 20.7,
+      "cog": 205.4,
       "nav_status": 0,
-      "last_update": "2026-11-28 04:57:47.596906952 +0000 UTC"
+      "last_update": "2026-11-30 23:41:33.605794257 +0000 UTC"
     },
     {
-      "mmsi": "230628000",
-      "name": "FINLANDIA",
-      "lat": 59.8115,
-      "lon": 24.7762,
-      "sog": 21.1,
-      "cog": 22.4,
-      "nav_status": 0,
-      "last_update": "2026-11-28 04:57:33.25955632 +0000 UTC"
-    },
-    {
-      "mmsi": "431010021",
-      "name": "SHUREI 2",
-      "lat": 34.4609,
-      "lon": 135.1787,
-      "sog": 20,
-      "cog": 42.2,
-      "nav_status": 0,
-      "last_update": "2026-11-28 04:57:15.863754088 +0000 UTC"
-    },
-    {
-      "mmsi": "316001269",
-      "name": "SPIRIT OF VI",
-      "lat": 48.8505,
-      "lon": -123.3544,
+      "mmsi": "245097000",
+      "name": "PULPCA",
+      "lat": 60.0219,
+      "lon": 21.6951,
       "sog": 19.9,
-      "cog": 200.7,
+      "cog": 348.1,
       "nav_status": 0,
-      "last_update": "2026-11-28 04:57:25.692008299 +0000 UTC"
+      "last_update": "2026-11-30 23:41:50.362812223 +0000 UTC"
+    },
+    {
+      "mmsi": "316011408",
+      "name": "COASTAL INSPIRATION",
+      "lat": 49.0107,
+      "lon": -123.306,
+      "sog": 19.9,
+      "cog": 101,
+      "nav_status": 0,
+      "last_update": "2026-11-30 23:41:52.877743346 +0000 UTC"
+    },
+    {
+      "mmsi": "248744000",
+      "name": "YSALINE",
+      "lat": 52.9267,
+      "lon": 1.4898,
+      "sog": 19.8,
+      "cog": 118.4,
+      "nav_status": 0,
+      "last_update": "2026-11-30 23:41:22.067816004 +0000 UTC"
+    },
+    {
+      "mmsi": "235667000",
+      "name": "STENA ADVENTURER",
+      "lat": 53.2613,
+      "lon": -5.5986,
+      "sog": 19.6,
+      "cog": 108.4,
+      "nav_status": 0,
+      "last_update": "2026-11-30 23:41:26.847483911 +0000 UTC"
+    },
+    {
+      "mmsi": "310459000",
+      "name": "ARCADIA",
+      "lat": 50.4819,
+      "lon": 0.7592,
+      "sog": 19.6,
+      "cog": 68.4,
+      "nav_status": 0,
+      "last_update": "2026-11-30 23:41:28.479771289 +0000 UTC"
+    },
+    {
+      "mmsi": "277466000",
+      "name": "REGINA SEAWAYS",
+      "lat": 54.6138,
+      "lon": 12.46,
+      "sog": 19.5,
+      "cog": 65.9,
+      "nav_status": 0,
+      "last_update": "2026-11-30 23:41:44.137900388 +0000 UTC"
     }
   ]
 }
