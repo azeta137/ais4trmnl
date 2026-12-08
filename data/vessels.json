@@ -1,210 +1,206 @@
 {
-  "updated_at": "2026-12-03T15:56:47Z",
-  "count": 2720,
+  "updated_at": "2026-12-08T16:21:17Z",
+  "count": 2651,
   "vessels": [
     {
-      "mmsi": "261011633",
-      "name": "HYDROCAT MURRAY",
-      "lat": 54.3461,
-      "lon": 18.7893,
+      "mmsi": "244834000",
+      "name": "SC ONYX",
+      "lat": 55.4724,
+      "lon": 8.4264,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 5,
+      "last_update": "2026-12-08 16:20:04.552468464 +0000 UTC"
+    },
+    {
+      "mmsi": "503745900",
+      "name": "EGS INDEPENDENCE",
+      "lat": -32.0641,
+      "lon": 115.7472,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 0,
+      "last_update": "2026-12-08 16:20:06.280775546 +0000 UTC"
+    },
+    {
+      "mmsi": "245382000",
+      "name": "KNRM-FRED",
+      "lat": 51.6217,
+      "lon": 3.6879,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 0,
+      "last_update": "2026-12-08 16:20:06.595603484 +0000 UTC"
+    },
+    {
+      "mmsi": "210588000",
+      "name": "LEDRA PRIDE",
+      "lat": 34.6452,
+      "lon": 33.0179,
       "sog": 102.3,
       "cog": 360,
       "nav_status": 8,
-      "last_update": "2026-12-03 15:56:36.270161298 +0000 UTC"
+      "last_update": "2026-12-08 16:20:06.792482248 +0000 UTC"
     },
     {
-      "mmsi": "273335020",
-      "name": "SEVRUGA",
-      "lat": 54.1217,
-      "lon": 38.2184,
+      "mmsi": "368210940",
+      "name": "ANNIE MOORE",
+      "lat": 40.6991,
+      "lon": -74.0412,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 15,
+      "last_update": "2026-12-08 16:20:08.634898127 +0000 UTC"
+    },
+    {
+      "mmsi": "271000422",
+      "name": "AVATEC",
+      "lat": 40.8598,
+      "lon": 29.2828,
       "sog": 102.3,
       "cog": 360,
       "nav_status": 0,
-      "last_update": "2026-12-03 15:56:34.690946886 +0000 UTC",
-      "ship_type": 52,
-      "destination": "UST LUGA"
+      "last_update": "2026-12-08 16:20:09.24787954 +0000 UTC"
     },
     {
-      "mmsi": "261008020",
-      "name": "NORTH STAR",
-      "lat": 54.4375,
-      "lon": 16.3874,
-      "sog": 102.3,
-      "cog": 346.3,
-      "nav_status": 5,
-      "last_update": "2026-12-03 15:55:45.253097508 +0000 UTC"
-    },
-    {
-      "mmsi": "538010780",
-      "name": "PETROBRAS 83",
-      "lat": 1.2596,
-      "lon": 103.6089,
+      "mmsi": "266099000",
+      "name": "VY 43 MINDY",
+      "lat": 57.4218,
+      "lon": 18.9157,
       "sog": 102.3,
       "cog": 360,
-      "nav_status": 3,
-      "last_update": "2026-12-03 15:55:56.304592417 +0000 UTC"
+      "nav_status": 7,
+      "last_update": "2026-12-08 16:20:20.99786267 +0000 UTC"
     },
     {
-      "mmsi": "232067832",
-      "name": "ARTEMIS",
-      "lat": 54.613,
-      "lon": -5.8943,
+      "mmsi": "263701380",
+      "name": "FERNANDO NAMORA",
+      "lat": 38.6516,
+      "lon": -9.0797,
       "sog": 102.3,
       "cog": 360,
+      "nav_status": 8,
+      "last_update": "2026-12-08 16:20:49.034578757 +0000 UTC"
+    },
+    {
+      "mmsi": "369990181",
+      "name": "CG29181",
+      "lat": 42.3422,
+      "lon": -71.0116,
+      "sog": 38.2,
+      "cog": 309.8,
       "nav_status": 0,
-      "last_update": "2026-12-03 15:56:03.423314551 +0000 UTC"
+      "last_update": "2026-12-08 16:20:06.125697097 +0000 UTC"
     },
     {
-      "mmsi": "244374235",
-      "name": "NT 11 WATERTRAPPER",
-      "lat": 52.3995,
-      "lon": 4.8998,
-      "sog": 102.3,
-      "cog": 360,
+      "mmsi": "368206330",
+      "name": "SOLANO",
+      "lat": 47.7903,
+      "lon": -122.4787,
+      "sog": 34,
+      "cog": 294,
       "nav_status": 0,
-      "last_update": "2026-12-03 15:56:18.61079235 +0000 UTC"
+      "last_update": "2026-12-08 16:20:49.368713909 +0000 UTC"
     },
     {
-      "mmsi": "265007070",
-      "name": "PERFORMER",
-      "lat": 57.5619,
-      "lon": 11.7825,
-      "sog": 102.3,
-      "cog": 360,
+      "mmsi": "369990214",
+      "name": "CG29214",
+      "lat": 45.6029,
+      "lon": -122.7803,
+      "sog": 33.3,
+      "cog": 320.6,
       "nav_status": 0,
-      "last_update": "2026-12-03 15:56:24.400608705 +0000 UTC"
+      "last_update": "2026-12-08 16:20:46.232832902 +0000 UTC"
     },
     {
-      "mmsi": "503000080",
-      "name": "MANNING",
-      "lat": -33.8618,
-      "lon": 151.227,
-      "sog": 102.3,
-      "cog": 360,
-      "nav_status": 5,
-      "last_update": "2026-12-03 15:56:27.422144818 +0000 UTC"
-    },
-    {
-      "mmsi": "111219507",
-      "name": "M 507",
-      "lat": 55.2122,
-      "lon": 12.2912,
-      "sog": 98.6,
-      "cog": 213.5,
+      "mmsi": "235057011",
+      "name": "MONSOON CLIPPER",
+      "lat": 51.513,
+      "lon": 0.1151,
+      "sog": 31.2,
+      "cog": 76.8,
       "nav_status": 0,
-      "last_update": "2026-12-03 15:55:36.175216341 +0000 UTC"
+      "last_update": "2026-12-08 16:20:08.298089831 +0000 UTC"
     },
     {
-      "mmsi": "247132200",
-      "name": "SNAV RIGEL",
-      "lat": 40.7911,
-      "lon": 14.2512,
-      "sog": 33.2,
-      "cog": 242.9,
+      "mmsi": "224781000",
+      "name": "VOLCAN DE TAGORO",
+      "lat": 28.2856,
+      "lon": -15.7528,
+      "sog": 31.2,
+      "cog": 104.3,
+      "nav_status": 9,
+      "last_update": "2026-12-08 16:21:02.941817699 +0000 UTC"
+    },
+    {
+      "mmsi": "368053730",
+      "name": "PYXIS",
+      "lat": 37.9618,
+      "lon": -122.4402,
+      "sog": 29.5,
+      "cog": 205.4,
       "nav_status": 0,
-      "last_update": "2026-12-03 15:56:26.771501095 +0000 UTC",
-      "ship_type": 49,
-      "destination": "ITPNZ"
-    },
-    {
-      "mmsi": "244615779",
-      "name": "TIGER",
-      "lat": 53.229,
-      "lon": 5.2766,
-      "sog": 32,
-      "cog": 116.7,
-      "nav_status": 0,
-      "last_update": "2026-12-03 15:56:37.155992153 +0000 UTC"
-    },
-    {
-      "mmsi": "477997220",
-      "name": "XIN MING ZHU XII",
-      "lat": 22.2888,
-      "lon": 114.108,
-      "sog": 30.6,
-      "cog": 258.4,
-      "nav_status": 5,
-      "last_update": "2026-12-03 15:56:36.81176364 +0000 UTC"
-    },
-    {
-      "mmsi": "219036652",
-      "name": "PROGRESSER",
-      "lat": 53.7755,
-      "lon": 6.9337,
-      "sog": 29.7,
-      "cog": 248.5,
-      "nav_status": 0,
-      "last_update": "2026-12-03 15:56:06.84143045 +0000 UTC"
+      "last_update": "2026-12-08 16:20:58.385006291 +0000 UTC"
     },
     {
       "mmsi": "368395270",
-      "name": "KARL  @RH@@@5B.M?,",
-      "lat": 37.7616,
-      "lon": -122.3311,
-      "sog": 29.1,
-      "cog": 4.9,
-      "nav_status": 0,
-      "last_update": "2026-12-03 15:56:08.162858525 +0000 UTC"
-    },
-    {
-      "mmsi": "259039000",
-      "name": "FALKEFJELL",
-      "lat": 70.6301,
-      "lon": 23.6074,
-      "sog": 29.1,
-      "cog": 191.4,
-      "nav_status": 0,
-      "last_update": "2026-12-03 15:56:19.929073413 +0000 UTC"
-    },
-    {
-      "mmsi": "244690555",
-      "name": "MSTX6",
-      "lat": 51.9003,
-      "lon": 4.462,
+      "name": "KARL",
+      "lat": 37.7358,
+      "lon": -122.2682,
       "sog": 28.5,
-      "cog": 264.9,
+      "cog": 103.7,
       "nav_status": 0,
-      "last_update": "2026-12-03 15:56:27.012602654 +0000 UTC"
+      "last_update": "2026-12-08 16:20:07.964716437 +0000 UTC"
     },
     {
-      "mmsi": "241804000",
-      "name": "AERO 3 HIGHSPEED",
-      "lat": 37.771,
-      "lon": 23.4155,
-      "sog": 27.6,
-      "cog": 29,
+      "mmsi": "369990257",
+      "name": "CG29257",
+      "lat": 40.4835,
+      "lon": -74.1292,
+      "sog": 28,
+      "cog": 84.7,
       "nav_status": 0,
-      "last_update": "2026-12-03 15:56:20.876454948 +0000 UTC"
+      "last_update": "2026-12-08 16:20:44.751403742 +0000 UTC"
     },
     {
-      "mmsi": "227658910",
-      "name": "LE CHATELET",
-      "lat": 46.8785,
-      "lon": -2.2053,
-      "sog": 27.3,
-      "cog": 215.7,
+      "mmsi": "245587000",
+      "name": "MEES (PILOTS)",
+      "lat": 53.6089,
+      "lon": 6.5606,
+      "sog": 27.7,
+      "cog": 121.5,
       "nav_status": 0,
-      "last_update": "2026-12-03 15:56:04.185636338 +0000 UTC"
+      "last_update": "2026-12-08 16:20:47.362444045 +0000 UTC"
     },
     {
-      "mmsi": "368302170",
-      "name": "PV GOLDEN GATE",
-      "lat": 37.8039,
-      "lon": -122.3748,
-      "sog": 24.1,
-      "cog": 107.2,
+      "mmsi": "247540000",
+      "name": "SUPER JET",
+      "lat": 40.5867,
+      "lon": 14.2848,
+      "sog": 27.1,
+      "cog": 223.3,
       "nav_status": 0,
-      "last_update": "2026-12-03 15:55:37.044293656 +0000 UTC"
+      "last_update": "2026-12-08 16:20:06.011487264 +0000 UTC"
     },
     {
-      "mmsi": "232039518",
-      "name": "WINDCAT 51",
-      "lat": 52.4324,
-      "lon": 4.3873,
-      "sog": 24,
-      "cog": 67.5,
+      "mmsi": "367380880",
+      "name": "GEMINI",
+      "lat": 37.8504,
+      "lon": -122.3881,
+      "sog": 27,
+      "cog": 167.7,
       "nav_status": 0,
-      "last_update": "2026-12-03 15:55:35.220555864 +0000 UTC"
+      "last_update": "2026-12-08 16:20:50.732056488 +0000 UTC"
+    },
+    {
+      "mmsi": "367677670",
+      "name": "SANCTUARY",
+      "lat": 42.3205,
+      "lon": -70.9916,
+      "sog": 26.3,
+      "cog": 330.4,
+      "nav_status": 0,
+      "last_update": "2026-12-08 16:20:49.262864486 +0000 UTC"
     }
   ]
 }
