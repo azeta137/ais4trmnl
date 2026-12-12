@@ -1,7 +1,27 @@
 {
-  "updated_at": "2026-12-11T10:57:51Z",
-  "count": 2809,
+  "updated_at": "2026-12-12T04:03:05Z",
+  "count": 2534,
   "vessels": [
+    {
+      "mmsi": "367609130",
+      "name": "BELLA K",
+      "lat": 47.663,
+      "lon": -122.3884,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 0,
+      "last_update": "2026-12-12 04:02:03.292184481 +0000 UTC"
+    },
+    {
+      "mmsi": "244951000",
+      "name": "MANTELMEEUW",
+      "lat": 51.4441,
+      "lon": 3.5927,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 5,
+      "last_update": "2026-12-12 04:02:12.27242645 +0000 UTC"
+    },
     {
       "mmsi": "219002586",
       "name": "HG 80 BEATRIX",
@@ -10,197 +30,177 @@
       "sog": 102.3,
       "cog": 360,
       "nav_status": 7,
-      "last_update": "2026-12-11 10:56:48.33388922 +0000 UTC"
+      "last_update": "2026-12-12 04:02:17.454634377 +0000 UTC"
     },
     {
-      "mmsi": "368368350",
-      "name": "BREEZY DAY",
-      "lat": 26.0928,
-      "lon": -80.1745,
+      "mmsi": "428009088",
+      "name": "DANCHOR X",
+      "lat": 31.8242,
+      "lon": 34.6451,
       "sog": 102.3,
       "cog": 360,
-      "nav_status": 0,
-      "last_update": "2026-12-11 10:56:50.287165185 +0000 UTC"
-    },
-    {
-      "mmsi": "244615506",
-      "name": "ZUID-HOLLAND-ZUID",
-      "lat": 51.8,
-      "lon": 4.6394,
-      "sog": 102.3,
-      "cog": 360,
-      "nav_status": 0,
-      "last_update": "2026-12-11 10:56:59.606156737 +0000 UTC"
-    },
-    {
-      "mmsi": "232065883",
-      "name": "SIERRA LIMA",
-      "lat": -80.1178,
-      "lon": -80.1178,
-      "sog": 102.3,
-      "cog": 360,
-      "nav_status": 15,
-      "last_update": "2026-12-11 10:56:59.791549425 +0000 UTC"
-    },
-    {
-      "mmsi": "268267001",
-      "name": "SUUS  (GUARD VESSEL)",
-      "lat": 52.5756,
-      "lon": 4.5299,
-      "sog": 102.3,
-      "cog": 360,
-      "nav_status": 0,
-      "last_update": "2026-12-11 10:57:06.927228669 +0000 UTC"
-    },
-    {
-      "mmsi": "271000422",
-      "name": "AVATEC",
-      "lat": 40.8598,
-      "lon": 29.2828,
-      "sog": 102.3,
-      "cog": 360,
-      "nav_status": 0,
-      "last_update": "2026-12-11 10:57:09.744940688 +0000 UTC"
-    },
-    {
-      "mmsi": "244090000",
-      "name": "SEMPER FIDELIS ZK-16",
-      "lat": 53.4097,
-      "lon": 6.208,
-      "sog": 102.3,
-      "cog": 360,
-      "nav_status": 7,
-      "last_update": "2026-12-11 10:57:21.674662113 +0000 UTC"
-    },
-    {
-      "mmsi": "261011633",
-      "name": "HYDROCAT MURRAY",
-      "lat": 54.3461,
-      "lon": 18.7893,
-      "sog": 102.3,
-      "cog": 360,
-      "nav_status": 8,
-      "last_update": "2026-12-11 10:57:34.857301591 +0000 UTC"
-    },
-    {
-      "mmsi": "368410790",
-      "name": "HARBOR CHARGER",
-      "lat": 40.6934,
-      "lon": -74.0148,
-      "sog": 102.3,
-      "cog": 360,
-      "nav_status": 0,
-      "last_update": "2026-12-11 10:57:36.864440899 +0000 UTC"
-    },
-    {
-      "mmsi": "477937200",
-      "name": "THE VENETIAN",
-      "lat": 22.2793,
-      "lon": 114.0987,
-      "sog": 37.6,
-      "cog": 50.4,
-      "nav_status": 9,
-      "last_update": "2026-12-11 10:57:15.760157458 +0000 UTC"
-    },
-    {
-      "mmsi": "212859000",
-      "name": "MERCEDES PINTO",
-      "lat": 28.2596,
-      "lon": -15.6092,
-      "sog": 33.5,
-      "cog": 288.2,
-      "nav_status": 0,
-      "last_update": "2026-12-11 10:57:34.216792689 +0000 UTC"
-    },
-    {
-      "mmsi": "224689000",
-      "name": "BENTAGO EXPRESS",
-      "lat": 27.9757,
-      "lon": -16.8426,
-      "sog": 32.7,
-      "cog": 270.4,
-      "nav_status": 0,
-      "last_update": "2026-12-11 10:57:06.982317842 +0000 UTC"
-    },
-    {
-      "mmsi": "224388000",
-      "name": "BANADEROS EXPRESS",
-      "lat": 28.4276,
-      "lon": -16.1532,
-      "sog": 32.5,
-      "cog": 310.9,
-      "nav_status": 0,
-      "last_update": "2026-12-11 10:57:17.462216826 +0000 UTC"
-    },
-    {
-      "mmsi": "512006326",
-      "name": "TOREA",
-      "lat": -36.8406,
-      "lon": 174.8094,
-      "sog": 30.2,
-      "cog": 65.4,
-      "nav_status": 15,
-      "last_update": "2026-12-11 10:57:17.751657929 +0000 UTC"
-    },
-    {
-      "mmsi": "257125290",
-      "name": "FREDRIKKE T-OLSEN",
-      "lat": 66.3915,
-      "lon": 12.795,
-      "sog": 30.1,
-      "cog": 258.3,
-      "nav_status": 0,
-      "last_update": "2026-12-11 10:57:00.109758642 +0000 UTC"
-    },
-    {
-      "mmsi": "247104200",
-      "name": "ANNA MARIA LAURO",
-      "lat": 40.7721,
-      "lon": 14.0321,
-      "sog": 28.6,
-      "cog": 95.7,
-      "nav_status": 0,
-      "last_update": "2026-12-11 10:57:40.590625605 +0000 UTC"
-    },
-    {
-      "mmsi": "477997054",
-      "name": "XIN MING ZHU VIII",
-      "lat": 22.2867,
-      "lon": 114.1022,
-      "sog": 26.8,
-      "cog": 72.1,
-      "nav_status": 8,
-      "last_update": "2026-12-11 10:57:45.456202879 +0000 UTC"
-    },
-    {
-      "mmsi": "477997147",
-      "name": "XIN MING ZHU XVI",
-      "lat": 22.2739,
-      "lon": 114.092,
-      "sog": 25.4,
-      "cog": 45.9,
       "nav_status": 5,
-      "last_update": "2026-12-11 10:57:32.400904345 +0000 UTC"
+      "last_update": "2026-12-12 04:02:18.537039478 +0000 UTC"
     },
     {
-      "mmsi": "563350200",
-      "name": "MAJESTIC MAGIC",
-      "lat": 1.2031,
-      "lon": 103.956,
-      "sog": 25.2,
-      "cog": 270.7,
-      "nav_status": 8,
-      "last_update": "2026-12-11 10:57:28.758815244 +0000 UTC"
-    },
-    {
-      "mmsi": "258289500",
-      "name": "FJORDGLIMT",
-      "lat": 63.4943,
-      "lon": 10.2994,
-      "sog": 23.7,
-      "cog": 149.5,
+      "mmsi": "511101737",
+      "name": "BARRA",
+      "lat": 41.5819,
+      "lon": 36.6325,
+      "sog": 102.3,
+      "cog": 360,
       "nav_status": 0,
-      "last_update": "2026-12-11 10:57:28.810584365 +0000 UTC"
+      "last_update": "2026-12-12 04:02:22.199342658 +0000 UTC"
+    },
+    {
+      "mmsi": "263701380",
+      "name": "FERNANDO NAMORA",
+      "lat": 38.6526,
+      "lon": -9.081,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 8,
+      "last_update": "2026-12-12 04:02:23.208674519 +0000 UTC"
+    },
+    {
+      "mmsi": "261182860",
+      "name": "HYDROBUD 1",
+      "lat": 54.436,
+      "lon": 16.3863,
+      "sog": 102.3,
+      "cog": 288.5,
+      "nav_status": 2,
+      "last_update": "2026-12-12 04:02:26.818104868 +0000 UTC"
+    },
+    {
+      "mmsi": "352002481",
+      "name": "BARU SIERRA NEVADA",
+      "lat": -22.8485,
+      "lon": -43.1294,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 1,
+      "last_update": "2026-12-12 04:02:48.133020242 +0000 UTC"
+    },
+    {
+      "mmsi": "244710626",
+      "name": "BENCKES",
+      "lat": 51.9447,
+      "lon": 4.0302,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 0,
+      "last_update": "2026-12-12 04:02:37.645654463 +0000 UTC"
+    },
+    {
+      "mmsi": "246087000",
+      "name": "KNRM-WATERSPORT",
+      "lat": 52.7023,
+      "lon": 5.2987,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 0,
+      "last_update": "2026-12-12 04:02:39.829899484 +0000 UTC"
+    },
+    {
+      "mmsi": "245382000",
+      "name": "KNRM-FRED",
+      "lat": 51.6217,
+      "lon": 3.6878,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 0,
+      "last_update": "2026-12-12 04:02:44.648200943 +0000 UTC"
+    },
+    {
+      "mmsi": "111219507",
+      "name": "M 507",
+      "lat": 54.8994,
+      "lon": 12.0935,
+      "sog": 102.2,
+      "cog": 1.7,
+      "nav_status": 0,
+      "last_update": "2026-12-12 04:02:36.289436927 +0000 UTC"
+    },
+    {
+      "mmsi": "368018070",
+      "name": "ARGO",
+      "lat": 37.7871,
+      "lon": -122.3661,
+      "sog": 28.3,
+      "cog": 307.5,
+      "nav_status": 0,
+      "last_update": "2026-12-12 04:02:58.735152223 +0000 UTC"
+    },
+    {
+      "mmsi": "244129776",
+      "name": "MSTX 15",
+      "lat": 51.9033,
+      "lon": 4.4818,
+      "sog": 27.3,
+      "cog": 123.1,
+      "nav_status": 0,
+      "last_update": "2026-12-12 04:02:49.376559933 +0000 UTC"
+    },
+    {
+      "mmsi": "563034500",
+      "name": "QUEEN STAR 8",
+      "lat": 1.1975,
+      "lon": 104.0149,
+      "sog": 21.6,
+      "cog": 271.9,
+      "nav_status": 0,
+      "last_update": "2026-12-12 04:02:36.987349075 +0000 UTC"
+    },
+    {
+      "mmsi": "247610800",
+      "name": "GRENDI HORIZON",
+      "lat": 43.9227,
+      "lon": 9.9962,
+      "sog": 19.5,
+      "cog": 33.7,
+      "nav_status": 0,
+      "last_update": "2026-12-12 04:02:51.202177027 +0000 UTC"
+    },
+    {
+      "mmsi": "247383300",
+      "name": "ECO VALENCIA",
+      "lat": 43.2005,
+      "lon": 7.047,
+      "sog": 19.4,
+      "cog": 47.2,
+      "nav_status": 0,
+      "last_update": "2026-12-12 04:02:13.182255793 +0000 UTC"
+    },
+    {
+      "mmsi": "265022000",
+      "name": "BOTNIA ENABLER",
+      "lat": 56.4396,
+      "lon": 7.5185,
+      "sog": 19.3,
+      "cog": 33.9,
+      "nav_status": 0,
+      "last_update": "2026-12-12 04:02:40.368280412 +0000 UTC"
+    },
+    {
+      "mmsi": "316011407",
+      "name": "COASTAL RENAISSANCE",
+      "lat": 49.1091,
+      "lon": -123.4487,
+      "sog": 19.3,
+      "cog": 299.5,
+      "nav_status": 0,
+      "last_update": "2026-12-12 04:03:00.089136292 +0000 UTC"
+    },
+    {
+      "mmsi": "248923000",
+      "name": "TORRENS",
+      "lat": 9.9987,
+      "lon": -79.9407,
+      "sog": 19.1,
+      "cog": 169,
+      "nav_status": 0,
+      "last_update": "2026-12-12 04:02:57.045032155 +0000 UTC"
     }
   ]
 }
