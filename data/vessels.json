@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T19:50:53Z",
-  "count": 2509,
+  "updated_at": "2026-12-14T00:08:03Z",
+  "count": 2703,
   "vessels": [
     {
       "mmsi": "367609130",
@@ -10,19 +10,37 @@
       "sog": 102.3,
       "cog": 360,
       "nav_status": 0,
-      "last_update": "2026-12-12 19:49:42.083602862 +0000 UTC"
+      "last_update": "2026-12-14 00:07:02.370786909 +0000 UTC"
     },
     {
-      "mmsi": "367415390",
-      "name": "EMPIRE STATE",
-      "lat": 40.7148,
-      "lon": -74.0179,
+      "mmsi": "244060365",
+      "name": "KNRM ARBOR VITAE",
+      "lat": 53.4088,
+      "lon": 6.1974,
       "sog": 102.3,
       "cog": 360,
       "nav_status": 0,
-      "last_update": "2026-12-12 19:49:43.317953419 +0000 UTC",
-      "ship_type": 60,
-      "destination": "HOB\\WFC"
+      "last_update": "2026-12-14 00:07:00.182938944 +0000 UTC"
+    },
+    {
+      "mmsi": "244090000",
+      "name": "SEMPER FIDELIS ZK-16",
+      "lat": 53.4097,
+      "lon": 6.208,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 7,
+      "last_update": "2026-12-14 00:07:01.42149868 +0000 UTC"
+    },
+    {
+      "mmsi": "219000962",
+      "name": "BERTHA K",
+      "lat": 57.0514,
+      "lon": 9.9222,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 0,
+      "last_update": "2026-12-14 00:07:01.798902307 +0000 UTC"
     },
     {
       "mmsi": "511101737",
@@ -32,177 +50,159 @@
       "sog": 102.3,
       "cog": 360,
       "nav_status": 0,
-      "last_update": "2026-12-12 19:49:51.59693592 +0000 UTC"
+      "last_update": "2026-12-14 00:07:01.962929563 +0000 UTC"
     },
     {
-      "mmsi": "245382000",
-      "name": "KNRM-FRED",
-      "lat": 51.6218,
-      "lon": 3.6878,
-      "sog": 102.3,
-      "cog": 360,
-      "nav_status": 0,
-      "last_update": "2026-12-12 19:49:55.060567156 +0000 UTC"
-    },
-    {
-      "mmsi": "263701380",
-      "name": "FERNANDO NAMORA",
-      "lat": 38.6526,
-      "lon": -9.081,
+      "mmsi": "261011633",
+      "name": "HYDROCAT MURRAY",
+      "lat": 54.3461,
+      "lon": 18.7893,
       "sog": 102.3,
       "cog": 360,
       "nav_status": 8,
-      "last_update": "2026-12-12 19:50:01.745231473 +0000 UTC"
+      "last_update": "2026-12-14 00:07:15.069807466 +0000 UTC"
     },
     {
-      "mmsi": "244834000",
-      "name": "SC ONYX",
-      "lat": 55.4725,
-      "lon": 8.4264,
+      "mmsi": "271044493",
+      "name": "MIP- 3",
+      "lat": 36.7916,
+      "lon": 34.636,
       "sog": 102.3,
       "cog": 360,
-      "nav_status": 5,
-      "last_update": "2026-12-12 19:50:04.293124066 +0000 UTC"
+      "nav_status": 0,
+      "last_update": "2026-12-14 00:07:22.86624155 +0000 UTC",
+      "ship_type": 52,
+      "destination": ""
     },
     {
-      "mmsi": "351808000",
-      "name": "MEDKON SINOP",
-      "lat": 38.9336,
-      "lon": 26.622,
+      "mmsi": "210588000",
+      "name": "LEDRA PRIDE",
+      "lat": 34.6452,
+      "lon": 33.018,
       "sog": 102.3,
-      "cog": 355.5,
+      "cog": 360,
+      "nav_status": 8,
+      "last_update": "2026-12-14 00:07:36.145314688 +0000 UTC"
+    },
+    {
+      "mmsi": "667002383",
+      "name": "MED SKY",
+      "lat": 38.6882,
+      "lon": 26.5245,
+      "sog": 102.3,
+      "cog": 123.2,
       "nav_status": 15,
-      "last_update": "2026-12-12 19:50:04.716955716 +0000 UTC"
+      "last_update": "2026-12-14 00:07:44.34874298 +0000 UTC"
     },
     {
-      "mmsi": "271002098",
-      "name": "DOGANAY",
-      "lat": 39.0547,
-      "lon": 26.6435,
+      "mmsi": "219385000",
+      "name": "BJOERNSHOLM",
+      "lat": 55.6793,
+      "lon": 12.593,
       "sog": 102.3,
-      "cog": 163.2,
+      "cog": 360,
+      "nav_status": 0,
+      "last_update": "2026-12-14 00:07:46.235034664 +0000 UTC"
+    },
+    {
+      "mmsi": "235034368",
+      "name": "MULTI-SURVEY 4",
+      "lat": 52.0456,
+      "lon": 5.1022,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 0,
+      "last_update": "2026-12-14 00:07:48.1312507 +0000 UTC"
+    },
+    {
+      "mmsi": "413308110",
+      "name": "HAI ZHU WAN",
+      "lat": 22.3209,
+      "lon": 114.0999,
+      "sog": 32.5,
+      "cog": 277.6,
+      "nav_status": 0,
+      "last_update": "2026-12-14 00:07:29.552180839 +0000 UTC"
+    },
+    {
+      "mmsi": "367742760",
+      "name": "",
+      "lat": 48.6188,
+      "lon": -123.0728,
+      "sog": 31.5,
+      "cog": 148,
       "nav_status": 15,
-      "last_update": "2026-12-12 19:50:04.821921086 +0000 UTC"
+      "last_update": "2026-12-14 00:07:24.829091072 +0000 UTC"
     },
     {
-      "mmsi": "257863000",
-      "name": "ROSESUND",
-      "lat": 60.5311,
-      "lon": 4.8787,
-      "sog": 102.3,
-      "cog": 360,
+      "mmsi": "512005706",
+      "name": "KORORA",
+      "lat": -36.7873,
+      "lon": 174.9486,
+      "sog": 30.1,
+      "cog": 255.5,
       "nav_status": 0,
-      "last_update": "2026-12-12 19:50:10.706466809 +0000 UTC"
+      "last_update": "2026-12-14 00:07:46.177909678 +0000 UTC"
     },
     {
-      "mmsi": "368410790",
-      "name": "HARBOR CHARGER",
-      "lat": 40.6934,
-      "lon": -74.0148,
-      "sog": 102.3,
-      "cog": 360,
+      "mmsi": "525009096",
+      "name": "DUMAI LINE 1",
+      "lat": 1.1619,
+      "lon": 103.8383,
+      "sog": 29.7,
+      "cog": 244.2,
       "nav_status": 0,
-      "last_update": "2026-12-12 19:50:36.702045858 +0000 UTC"
+      "last_update": "2026-12-14 00:07:39.991572655 +0000 UTC"
     },
     {
-      "mmsi": "366989360",
-      "name": "INTINTOLI",
-      "lat": 37.9058,
-      "lon": -122.4222,
-      "sog": 36.6,
-      "cog": 345.4,
+      "mmsi": "525801366",
+      "name": "RUBY OF DUMAI",
+      "lat": 1.1608,
+      "lon": 103.9092,
+      "sog": 26.3,
+      "cog": 332.8,
       "nav_status": 0,
-      "last_update": "2026-12-12 19:50:28.772915102 +0000 UTC"
+      "last_update": "2026-12-14 00:07:10.859637336 +0000 UTC"
     },
     {
-      "mmsi": "338926019",
-      "name": "CG32119",
-      "lat": 47.9749,
-      "lon": -122.2467,
-      "sog": 32,
-      "cog": 103.7,
-      "nav_status": 0,
-      "last_update": "2026-12-12 19:50:10.27236227 +0000 UTC"
+      "mmsi": "525110555",
+      "name": "KEPRICORALVICTORYY",
+      "lat": 1.2916,
+      "lon": 104.0991,
+      "sog": 25.6,
+      "cog": 19.1,
+      "nav_status": 9,
+      "last_update": "2026-12-14 00:07:46.353761094 +0000 UTC"
     },
     {
-      "mmsi": "224836000",
-      "name": "VOLCAN DE TIRAJANA",
-      "lat": 36.0849,
-      "lon": -5.3774,
-      "sog": 30.5,
-      "cog": 172.9,
+      "mmsi": "503174880",
+      "name": "MARTIN GREEN",
+      "lat": -33.8245,
+      "lon": 151.062,
+      "sog": 24.4,
+      "cog": 278.8,
       "nav_status": 0,
-      "last_update": "2026-12-12 19:50:36.243882936 +0000 UTC"
+      "last_update": "2026-12-14 00:07:28.879602262 +0000 UTC"
     },
     {
-      "mmsi": "219036652",
-      "name": "PROGRESSER",
-      "lat": 54.062,
-      "lon": 6.8844,
-      "sog": 27,
-      "cog": 73.6,
-      "nav_status": 0,
-      "last_update": "2026-12-12 19:50:04.919056962 +0000 UTC"
+      "mmsi": "503164690",
+      "name": "PILOT VESSEL TORQUAY",
+      "lat": -38.3044,
+      "lon": 144.6153,
+      "sog": 23.6,
+      "cog": 44.6,
+      "nav_status": 15,
+      "last_update": "2026-12-14 00:07:03.309181015 +0000 UTC"
     },
     {
-      "mmsi": "563021430",
-      "name": "PILOT GP54",
-      "lat": 1.2542,
-      "lon": 103.8827,
-      "sog": 26.4,
-      "cog": 269.9,
+      "mmsi": "368116140",
+      "name": "SIGNS TO LIBERTY",
+      "lat": 40.564,
+      "lon": -73.9281,
+      "sog": 22.8,
+      "cog": 247.6,
       "nav_status": 0,
-      "last_update": "2026-12-12 19:50:35.506929031 +0000 UTC"
-    },
-    {
-      "mmsi": "345090028",
-      "name": "XCARET",
-      "lat": 20.5667,
-      "lon": -87.0313,
-      "sog": 22.2,
-      "cog": 136.6,
-      "nav_status": 0,
-      "last_update": "2026-12-12 19:50:17.7043228 +0000 UTC"
-    },
-    {
-      "mmsi": "367791140",
-      "name": "MUNSEE",
-      "lat": 40.6762,
-      "lon": -74.0215,
-      "sog": 21.1,
-      "cog": 187,
-      "nav_status": 0,
-      "last_update": "2026-12-12 19:50:08.710170513 +0000 UTC"
-    },
-    {
-      "mmsi": "247333600",
-      "name": "TAORMINA",
-      "lat": 37.2001,
-      "lon": 15.2046,
-      "sog": 21.1,
-      "cog": 183.7,
-      "nav_status": 0,
-      "last_update": "2026-12-12 19:50:23.309324037 +0000 UTC"
-    },
-    {
-      "mmsi": "431017994",
-      "name": "FERRY KYOTO",
-      "lat": 34.4013,
-      "lon": 134.2096,
-      "sog": 20.8,
-      "cog": 113.7,
-      "nav_status": 0,
-      "last_update": "2026-12-12 19:50:08.299330026 +0000 UTC"
-    },
-    {
-      "mmsi": "228466800",
-      "name": "CMA CGM FORT BOURBON",
-      "lat": 43.5613,
-      "lon": 7.6898,
-      "sog": 20.3,
-      "cog": 232,
-      "nav_status": 0,
-      "last_update": "2026-12-12 19:50:16.590173126 +0000 UTC"
+      "last_update": "2026-12-14 00:07:39.55732219 +0000 UTC"
     }
   ]
 }
