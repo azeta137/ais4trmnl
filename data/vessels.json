@@ -1,58 +1,36 @@
 {
-  "updated_at": "2026-12-17T16:56:17Z",
-  "count": 2722,
+  "updated_at": "2026-12-17T21:00:04Z",
+  "count": 2435,
   "vessels": [
     {
-      "mmsi": "538012546",
-      "name": "PATMOS DAWN",
-      "ship_type": 78,
-      "destination": "RU LED",
-      "lat": 59.8793,
-      "lon": 30.5377,
+      "mmsi": "244090000",
+      "name": "SEMPER FIDELIS ZK-16",
+      "lat": 53.3347,
+      "lon": 6.3045,
       "sog": 102.3,
       "cog": 360,
-      "nav_status": 5,
-      "last_update": "2026-12-17 16:55:47.870152456 +0000 UTC"
+      "nav_status": 7,
+      "last_update": "2026-12-17 20:59:10.217565719 +0000 UTC"
     },
     {
-      "mmsi": "316014014",
-      "name": "TAKAYA",
-      "lat": 49.2864,
-      "lon": -123.1005,
-      "sog": 102.3,
-      "cog": 360,
-      "nav_status": 15,
-      "last_update": "2026-12-17 16:55:19.606284456 +0000 UTC"
-    },
-    {
-      "mmsi": "367637350",
-      "name": "GRACIE LEE",
-      "lat": 29.4699,
-      "lon": -94.9615,
-      "sog": 102.3,
-      "cog": 360,
-      "nav_status": 5,
-      "last_update": "2026-12-17 16:55:23.064710207 +0000 UTC"
-    },
-    {
-      "mmsi": "261011633",
-      "name": "HYDROCAT MURRAY",
-      "lat": 54.3461,
-      "lon": 18.7893,
-      "sog": 102.3,
-      "cog": 360,
-      "nav_status": 8,
-      "last_update": "2026-12-17 16:55:26.136376272 +0000 UTC"
-    },
-    {
-      "mmsi": "316046329",
-      "name": "PITT KNIGHT",
-      "lat": 49.2313,
-      "lon": -122.7708,
+      "mmsi": "244045000",
+      "name": "HEBO-CAT 15",
+      "lat": 51.8713,
+      "lon": 4.3109,
       "sog": 102.3,
       "cog": 360,
       "nav_status": 0,
-      "last_update": "2026-12-17 16:55:27.24841473 +0000 UTC"
+      "last_update": "2026-12-17 20:59:15.135517553 +0000 UTC"
+    },
+    {
+      "mmsi": "235092459",
+      "name": "STENA ICEMAX",
+      "lat": 34.0994,
+      "lon": 32.5246,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 0,
+      "last_update": "2026-12-17 20:59:20.37095212 +0000 UTC"
     },
     {
       "mmsi": "244010774",
@@ -62,147 +40,167 @@
       "sog": 102.3,
       "cog": 360,
       "nav_status": 5,
-      "last_update": "2026-12-17 16:55:31.783650262 +0000 UTC"
+      "last_update": "2026-12-17 20:59:23.215977412 +0000 UTC"
+    },
+    {
+      "mmsi": "368410790",
+      "name": "HARBOR CHARGER",
+      "lat": 40.6934,
+      "lon": -74.0148,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 0,
+      "last_update": "2026-12-17 20:59:25.365728172 +0000 UTC"
+    },
+    {
+      "mmsi": "261011633",
+      "name": "HYDROCAT MURRAY",
+      "lat": 54.3461,
+      "lon": 18.7893,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 8,
+      "last_update": "2026-12-17 20:59:25.856602549 +0000 UTC"
+    },
+    {
+      "mmsi": "210588000",
+      "name": "LEDRA PRIDE",
+      "lat": 34.6452,
+      "lon": 33.018,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 8,
+      "last_update": "2026-12-17 20:59:25.880953359 +0000 UTC"
+    },
+    {
+      "mmsi": "271050193",
+      "name": "CHEM LEADER",
+      "lat": 38.8112,
+      "lon": 26.8627,
+      "sog": 102.3,
+      "cog": 354.4,
+      "nav_status": 15,
+      "last_update": "2026-12-17 20:59:39.599237646 +0000 UTC"
+    },
+    {
+      "mmsi": "367609130",
+      "name": "BELLA K",
+      "lat": 47.663,
+      "lon": -122.3884,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 0,
+      "last_update": "2026-12-17 20:59:42.642061879 +0000 UTC"
     },
     {
       "mmsi": "244951000",
       "name": "MANTELMEEUW",
-      "lat": 51.3966,
-      "lon": 3.5662,
+      "lat": 51.4441,
+      "lon": 3.5927,
       "sog": 102.3,
       "cog": 360,
       "nav_status": 5,
-      "last_update": "2026-12-17 16:55:33.031625975 +0000 UTC"
+      "last_update": "2026-12-17 20:59:42.958703358 +0000 UTC"
     },
     {
-      "mmsi": "219028421",
-      "name": "TORM CAVATINA",
-      "lat": 22.0956,
-      "lon": 113.8888,
+      "mmsi": "601126900",
+      "name": "SEA EXPRESS",
+      "lat": -29.8682,
+      "lon": 31.0141,
       "sog": 102.3,
       "cog": 360,
-      "nav_status": 1,
-      "last_update": "2026-12-17 16:55:37.241045986 +0000 UTC"
+      "nav_status": 8,
+      "last_update": "2026-12-17 20:59:48.734966235 +0000 UTC"
     },
     {
-      "mmsi": "227008170",
-      "name": "MOLENEZ",
-      "lat": 48.3816,
-      "lon": -4.4862,
+      "mmsi": "241470000",
+      "name": "NISSOS SAMOS",
+      "lat": 38.6236,
+      "lon": 26.2475,
+      "sog": 102.3,
+      "cog": 38.9,
+      "nav_status": 15,
+      "last_update": "2026-12-17 20:59:52.125276903 +0000 UTC"
+    },
+    {
+      "mmsi": "310862000",
+      "name": "URIEL",
+      "lat": 39.5634,
+      "lon": 2.6306,
       "sog": 102.3,
       "cog": 360,
+      "nav_status": 5,
+      "last_update": "2026-12-17 20:59:52.551658954 +0000 UTC"
+    },
+    {
+      "mmsi": "273218630",
+      "name": "GOGLAND REEFER",
+      "lat": 57.6743,
+      "lon": 32.5325,
+      "sog": 89,
+      "cog": 176.9,
       "nav_status": 0,
-      "last_update": "2026-12-17 16:55:41.395883772 +0000 UTC"
+      "last_update": "2026-12-17 20:59:53.559380722 +0000 UTC"
     },
     {
-      "mmsi": "244003316",
-      "name": "NB1 WATERBUFFEL",
-      "lat": 52.3994,
-      "lon": 4.8999,
-      "sog": 102.3,
-      "cog": 360,
+      "mmsi": "367578720",
+      "name": "LIGHTNING",
+      "lat": 42.3158,
+      "lon": -70.9361,
+      "sog": 26.5,
+      "cog": 145.3,
       "nav_status": 0,
-      "last_update": "2026-12-17 16:55:51.030554946 +0000 UTC"
+      "last_update": "2026-12-17 20:59:25.125331131 +0000 UTC"
     },
     {
-      "mmsi": "367434210",
-      "name": "FIORELLO LAGUARDIA",
-      "lat": 40.7353,
-      "lon": -74.0263,
-      "sog": 102.3,
-      "cog": 360,
+      "mmsi": "235090769",
+      "name": "ESTUARY ELAN",
+      "lat": 51.4518,
+      "lon": 1.4651,
+      "sog": 24.7,
+      "cog": 291.2,
       "nav_status": 0,
-      "last_update": "2026-12-17 16:55:54.383583897 +0000 UTC"
+      "last_update": "2026-12-17 20:59:28.203112651 +0000 UTC"
     },
     {
-      "mmsi": "367434220",
-      "name": "YOGI BERRA",
-      "lat": 40.7468,
-      "lon": -74.0219,
-      "sog": 102.3,
-      "cog": 360,
+      "mmsi": "503100480",
+      "name": "RUBY LANGFORD",
+      "lat": -33.8469,
+      "lon": 151.1886,
+      "sog": 24.1,
+      "cog": 134,
       "nav_status": 0,
-      "last_update": "2026-12-17 16:55:57.960180146 +0000 UTC"
+      "last_update": "2026-12-17 20:59:05.632353774 +0000 UTC"
     },
     {
-      "mmsi": "244615779",
-      "name": "TIGER",
-      "lat": 53.234,
-      "lon": 5.1956,
-      "sog": 33.8,
-      "cog": 278.1,
+      "mmsi": "211591090",
+      "name": "AMISIA",
+      "lat": 53.6208,
+      "lon": 6.4495,
+      "sog": 24,
+      "cog": 108.4,
       "nav_status": 0,
-      "last_update": "2026-12-17 16:55:53.530360842 +0000 UTC"
+      "last_update": "2026-12-17 20:59:44.998253615 +0000 UTC"
     },
     {
-      "mmsi": "477958100",
-      "name": "GOURMET DINING",
-      "lat": 22.2922,
-      "lon": 114.1339,
-      "sog": 33.7,
-      "cog": 85.6,
-      "nav_status": 9,
-      "last_update": "2026-12-17 16:55:38.811769157 +0000 UTC"
-    },
-    {
-      "mmsi": "368067090",
-      "name": "RELIANCE",
-      "lat": 47.5701,
-      "lon": -122.5088,
-      "sog": 33.6,
-      "cog": 247.3,
+      "mmsi": "276859000",
+      "name": "MYSTAR",
+      "lat": 59.6549,
+      "lon": 24.7219,
+      "sog": 22.9,
+      "cog": 24.9,
       "nav_status": 0,
-      "last_update": "2026-12-17 16:55:33.536949916 +0000 UTC"
+      "last_update": "2026-12-17 20:59:21.476622286 +0000 UTC"
     },
     {
-      "mmsi": "316052438",
-      "name": "STHUQI",
-      "lat": 49.2461,
-      "lon": -123.621,
-      "sog": 32.8,
-      "cog": 252.2,
-      "nav_status": 9,
-      "last_update": "2026-12-17 16:55:49.220971364 +0000 UTC"
-    },
-    {
-      "mmsi": "368053730",
-      "name": "PYXIS",
-      "lat": 38.0187,
-      "lon": -122.3726,
-      "sog": 31.8,
-      "cog": 57.7,
+      "mmsi": "352005196",
+      "name": "PANSTAR MIRACLE",
+      "lat": 34.4369,
+      "lon": 134.0979,
+      "sog": 22.4,
+      "cog": 100.4,
       "nav_status": 0,
-      "last_update": "2026-12-17 16:55:40.692132536 +0000 UTC"
-    },
-    {
-      "mmsi": "210753000",
-      "name": "PEPITA CASTELLVI",
-      "lat": 28.392,
-      "lon": -15.9532,
-      "sog": 31.2,
-      "cog": 116.7,
-      "nav_status": 0,
-      "last_update": "2026-12-17 16:55:13.716168226 +0000 UTC"
-    },
-    {
-      "mmsi": "224781000",
-      "name": "VOLCAN DE TAGORO",
-      "lat": 28.2573,
-      "lon": -15.6037,
-      "sog": 30.6,
-      "cog": 289,
-      "nav_status": 9,
-      "last_update": "2026-12-17 16:55:05.803016974 +0000 UTC"
-    },
-    {
-      "mmsi": "338224000",
-      "name": "DOC MAYNARD",
-      "lat": 47.6014,
-      "lon": -122.3643,
-      "sog": 28.7,
-      "cog": 273,
-      "nav_status": 0,
-      "last_update": "2026-12-17 16:55:31.384988542 +0000 UTC"
+      "last_update": "2026-12-17 20:59:31.262543908 +0000 UTC"
     }
   ]
 }
