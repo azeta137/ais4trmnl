@@ -1,48 +1,38 @@
 {
-  "updated_at": "2026-12-18T05:55:01Z",
-  "count": 2718,
+  "updated_at": "2026-12-18T21:42:58Z",
+  "count": 2592,
   "vessels": [
     {
-      "mmsi": "271046740",
-      "name": "",
-      "lat": 38.8338,
-      "lon": 26.8882,
+      "mmsi": "210588000",
+      "name": "LEDRA PRIDE",
+      "ship_type": 52,
+      "destination": "CYLIM",
+      "lat": 34.6452,
+      "lon": 33.018,
       "sog": 102.3,
-      "cog": 121.3,
+      "cog": 360,
+      "nav_status": 8,
+      "last_update": "2026-12-18 21:42:36.946765576 +0000 UTC"
+    },
+    {
+      "mmsi": "636020326",
+      "name": "BREMEN",
+      "lat": 38.7894,
+      "lon": 26.5455,
+      "sog": 102.3,
+      "cog": 88.5,
       "nav_status": 15,
-      "last_update": "2026-12-18 05:53:48.760583414 +0000 UTC"
+      "last_update": "2026-12-18 21:41:55.692706619 +0000 UTC"
     },
     {
-      "mmsi": "235034368",
-      "name": "MULTI-SURVEY 4",
-      "lat": 51.9773,
-      "lon": 4.1219,
+      "mmsi": "244750241",
+      "name": "ANNE FRANK",
+      "lat": 52.3674,
+      "lon": 4.9342,
       "sog": 102.3,
       "cog": 360,
       "nav_status": 0,
-      "last_update": "2026-12-18 05:53:53.260167508 +0000 UTC"
-    },
-    {
-      "mmsi": "244003316",
-      "name": "NB1 WATERBUFFEL",
-      "lat": 52.3995,
-      "lon": 4.9,
-      "sog": 102.3,
-      "cog": 360,
-      "nav_status": 0,
-      "last_update": "2026-12-18 05:53:59.519673325 +0000 UTC"
-    },
-    {
-      "mmsi": "244951000",
-      "name": "MANTELMEEUW",
-      "ship_type": 99,
-      "destination": "",
-      "lat": 51.4441,
-      "lon": 3.5927,
-      "sog": 102.3,
-      "cog": 360,
-      "nav_status": 5,
-      "last_update": "2026-12-18 05:54:12.484595231 +0000 UTC"
+      "last_update": "2026-12-18 21:41:58.262626112 +0000 UTC"
     },
     {
       "mmsi": "244090000",
@@ -52,157 +42,167 @@
       "sog": 102.3,
       "cog": 360,
       "nav_status": 7,
-      "last_update": "2026-12-18 05:54:21.631295522 +0000 UTC"
+      "last_update": "2026-12-18 21:42:00.162568791 +0000 UTC"
     },
     {
-      "mmsi": "525210284",
-      "name": "RIMAU SUMATERA",
-      "lat": 1.1549,
-      "lon": 103.9414,
-      "sog": 102.3,
-      "cog": 360,
-      "nav_status": 1,
-      "last_update": "2026-12-18 05:54:23.942742528 +0000 UTC"
-    },
-    {
-      "mmsi": "503000080",
-      "name": "MANNING",
-      "lat": -33.8618,
-      "lon": 151.227,
+      "mmsi": "244010774",
+      "name": "SFORZO",
+      "lat": 51.8808,
+      "lon": 4.3096,
       "sog": 102.3,
       "cog": 360,
       "nav_status": 5,
-      "last_update": "2026-12-18 05:54:30.915182353 +0000 UTC"
+      "last_update": "2026-12-18 21:42:21.79833599 +0000 UTC"
     },
     {
-      "mmsi": "211337780",
-      "name": "ATALANTA",
-      "lat": 53.8987,
-      "lon": 11.4513,
+      "mmsi": "235034368",
+      "name": "MULTI-SURVEY 4",
+      "lat": 51.9773,
+      "lon": 4.1219,
       "sog": 102.3,
       "cog": 360,
-      "nav_status": 5,
-      "last_update": "2026-12-18 05:54:35.63426887 +0000 UTC"
+      "nav_status": 0,
+      "last_update": "2026-12-18 21:42:33.003688264 +0000 UTC"
     },
     {
-      "mmsi": "244775000",
-      "name": "KNRM -",
-      "lat": 52.9439,
-      "lon": 5.6359,
+      "mmsi": "229938000",
+      "name": "SEA SPRINTER",
+      "lat": 38.7636,
+      "lon": 26.9143,
+      "sog": 102.3,
+      "cog": 108.6,
+      "nav_status": 15,
+      "last_update": "2026-12-18 21:42:35.507010906 +0000 UTC"
+    },
+    {
+      "mmsi": "219002586",
+      "name": "HG 80 BEATRIX",
+      "lat": 57.5919,
+      "lon": 9.9537,
       "sog": 102.3,
       "cog": 360,
-      "nav_status": 15,
-      "last_update": "2026-12-18 05:54:39.122882391 +0000 UTC"
+      "nav_status": 7,
+      "last_update": "2026-12-18 21:42:38.308998591 +0000 UTC"
     },
     {
-      "mmsi": "271271044",
-      "name": "NINA 1",
-      "lat": 39.0521,
-      "lon": 26.7005,
+      "mmsi": "244060365",
+      "name": "KNRM ARBOR VITAE",
+      "lat": 53.4088,
+      "lon": 6.1974,
       "sog": 102.3,
-      "cog": 347.5,
-      "nav_status": 15,
-      "last_update": "2026-12-18 05:54:41.509940658 +0000 UTC"
+      "cog": 360,
+      "nav_status": 0,
+      "last_update": "2026-12-18 21:42:40.455206304 +0000 UTC"
     },
     {
-      "mmsi": "271050193",
-      "name": "CHEM LEADER",
-      "lat": 38.875,
-      "lon": 26.8331,
-      "sog": 102.3,
-      "cog": 257.3,
-      "nav_status": 15,
-      "last_update": "2026-12-18 05:54:41.625213976 +0000 UTC"
-    },
-    {
-      "mmsi": "316014014",
-      "name": "TAKAYA",
-      "lat": 49.2863,
-      "lon": -123.1005,
+      "mmsi": "710001249",
+      "name": "SAAM PARECI",
+      "lat": -22.8701,
+      "lon": -43.2133,
       "sog": 102.2,
-      "cog": 360,
+      "cog": 0,
       "nav_status": 0,
-      "last_update": "2026-12-18 05:54:09.250914631 +0000 UTC"
+      "last_update": "2026-12-18 21:42:37.770957489 +0000 UTC"
     },
     {
-      "mmsi": "265627628",
-      "name": "",
-      "lat": 57.5744,
-      "lon": 11.778,
-      "sog": 96,
-      "cog": 16.2,
-      "nav_status": 0,
-      "last_update": "2026-12-18 05:54:07.918604282 +0000 UTC"
+      "mmsi": "636022329",
+      "name": "LODESTAR BINGO",
+      "lat": 59.892,
+      "lon": 30.5505,
+      "sog": 62.5,
+      "cog": 322.7,
+      "nav_status": 5,
+      "last_update": "2026-12-18 21:42:08.127452535 +0000 UTC"
     },
     {
-      "mmsi": "369493738",
-      "name": "CG45738",
-      "lat": 32.0365,
-      "lon": -80.9027,
-      "sog": 33,
-      "cog": 277.9,
+      "mmsi": "512005085",
+      "name": "CLIPPER 5",
+      "lat": -36.842,
+      "lon": 174.8853,
+      "sog": 30.2,
+      "cog": 281,
       "nav_status": 0,
-      "last_update": "2026-12-18 05:54:37.262935241 +0000 UTC"
+      "last_update": "2026-12-18 21:42:38.75246559 +0000 UTC"
     },
     {
-      "mmsi": "241803000",
-      "name": "AERO 2 HIGHSPEED",
-      "lat": 37.4881,
-      "lon": 23.4912,
-      "sog": 29.5,
-      "cog": 300.7,
+      "mmsi": "224131000",
+      "name": "BAJAMAR EXPRESS",
+      "lat": 28.453,
+      "lon": -16.1936,
+      "sog": 30.2,
+      "cog": 128,
       "nav_status": 0,
-      "last_update": "2026-12-18 05:54:39.956201126 +0000 UTC"
+      "last_update": "2026-12-18 21:42:40.052992525 +0000 UTC"
     },
     {
-      "mmsi": "232008821",
-      "name": "JUPITER CLIPPER",
-      "lat": 51.4862,
-      "lon": -0.0205,
-      "sog": 29.3,
-      "cog": 294.1,
+      "mmsi": "266444000",
+      "name": "GOTLAND",
+      "lat": 57.6213,
+      "lon": 18.1412,
+      "sog": 23,
+      "cog": 74.9,
       "nav_status": 0,
-      "last_update": "2026-12-18 05:54:07.667255973 +0000 UTC"
+      "last_update": "2026-12-18 21:42:11.400800298 +0000 UTC"
     },
     {
-      "mmsi": "259664000",
-      "name": "LOVUND EXPRESS",
-      "lat": 66.4003,
-      "lon": 12.4849,
-      "sog": 27.5,
-      "cog": 53.4,
+      "mmsi": "503106820",
+      "name": "FAIRLIGHT",
+      "lat": -33.8096,
+      "lon": 151.2779,
+      "sog": 22.8,
+      "cog": 190.6,
       "nav_status": 0,
-      "last_update": "2026-12-18 05:54:41.639699873 +0000 UTC"
+      "last_update": "2026-12-18 21:42:27.819510314 +0000 UTC"
     },
     {
-      "mmsi": "525501982",
-      "name": "EMERALD OF DUMAI",
-      "lat": 1.1771,
-      "lon": 103.8651,
-      "sog": 27.4,
-      "cog": 79.4,
+      "mmsi": "258092000",
+      "name": "SUPERSPEED 2",
+      "lat": 57.9233,
+      "lon": 8.6439,
+      "sog": 22.6,
+      "cog": 292,
       "nav_status": 0,
-      "last_update": "2026-12-18 05:54:24.683862228 +0000 UTC"
+      "last_update": "2026-12-18 21:42:37.772040926 +0000 UTC"
     },
     {
-      "mmsi": "261080070",
-      "name": "PILOT 23",
-      "lat": 54.4432,
-      "lon": 18.677,
-      "sog": 25.6,
-      "cog": 33.5,
+      "mmsi": "369493127",
+      "name": "FORT MACON",
+      "lat": 36.9437,
+      "lon": -76.1771,
+      "sog": 22.1,
+      "cog": 193.1,
       "nav_status": 0,
-      "last_update": "2026-12-18 05:54:36.643825281 +0000 UTC"
+      "last_update": "2026-12-18 21:42:10.443767328 +0000 UTC"
     },
     {
-      "mmsi": "503046120",
-      "name": "CATHERINE HAMLIN",
-      "lat": -33.862,
-      "lon": 151.2563,
-      "sog": 25.1,
-      "cog": 108.3,
+      "mmsi": "276859000",
+      "name": "MYSTAR",
+      "lat": 59.9152,
+      "lon": 24.879,
+      "sog": 21.9,
+      "cog": 6,
       "nav_status": 0,
-      "last_update": "2026-12-18 05:54:17.286922542 +0000 UTC"
+      "last_update": "2026-12-18 21:42:28.440543283 +0000 UTC"
+    },
+    {
+      "mmsi": "240558000",
+      "name": "NISSOS RODOS",
+      "lat": 36.5623,
+      "lon": 27.6629,
+      "sog": 21.8,
+      "cog": 291.9,
+      "nav_status": 0,
+      "last_update": "2026-12-18 21:42:35.619008379 +0000 UTC"
+    },
+    {
+      "mmsi": "512001158",
+      "name": "TE WAIORA",
+      "lat": -36.8239,
+      "lon": 174.8461,
+      "sog": 21.6,
+      "cog": 239.2,
+      "nav_status": 0,
+      "last_update": "2026-12-18 21:42:08.447037001 +0000 UTC"
     }
   ]
 }
