@@ -1,38 +1,28 @@
 {
-  "updated_at": "2026-12-20T08:44:40Z",
-  "count": 2255,
+  "updated_at": "2026-12-20T15:07:36Z",
+  "count": 2298,
   "vessels": [
     {
-      "mmsi": "273126000",
-      "name": "KAPITAN M. IZMAYLOV",
-      "lat": 60.5185,
-      "lon": 28.3643,
+      "mmsi": "257070800",
+      "name": "ALEA OF LOFOTEN",
+      "ship_type": 60,
+      "destination": "SVOLVEAR",
+      "lat": 68.2418,
+      "lon": 14.586,
       "sog": 102.3,
       "cog": 360,
       "nav_status": 0,
-      "last_update": "2026-12-20 08:43:42.753648952 +0000 UTC",
-      "ship_type": 90,
-      "destination": "RU_VYB"
+      "last_update": "2026-12-20 15:06:46.946918288 +0000 UTC"
     },
     {
-      "mmsi": "259028270",
-      "name": "MAROSUND",
-      "lat": 70.7763,
-      "lon": 27.2107,
+      "mmsi": "314204000",
+      "name": "GOLD TIDE",
+      "lat": 59.8257,
+      "lon": 28.4226,
       "sog": 102.3,
       "cog": 360,
       "nav_status": 0,
-      "last_update": "2026-12-20 08:43:45.837402581 +0000 UTC"
-    },
-    {
-      "mmsi": "258270500",
-      "name": "SALMAR NORD 1",
-      "lat": 69.4756,
-      "lon": 17.5519,
-      "sog": 102.3,
-      "cog": 360,
-      "nav_status": 5,
-      "last_update": "2026-12-20 08:44:03.462030248 +0000 UTC"
+      "last_update": "2026-12-20 15:06:38.691027698 +0000 UTC"
     },
     {
       "mmsi": "258004560",
@@ -42,17 +32,37 @@
       "sog": 102.3,
       "cog": 360,
       "nav_status": 0,
-      "last_update": "2026-12-20 08:44:18.952730623 +0000 UTC"
+      "last_update": "2026-12-20 15:06:48.170257905 +0000 UTC"
     },
     {
-      "mmsi": "257863000",
-      "name": "ROSESUND",
-      "lat": 60.5311,
-      "lon": 4.8787,
+      "mmsi": "257960700",
+      "name": "EA LUMA",
+      "lat": 63.6882,
+      "lon": 8.7603,
       "sog": 102.3,
       "cog": 360,
       "nav_status": 0,
-      "last_update": "2026-12-20 08:44:21.966516936 +0000 UTC"
+      "last_update": "2026-12-20 15:06:52.07322562 +0000 UTC"
+    },
+    {
+      "mmsi": "259028270",
+      "name": "MAROSUND",
+      "lat": 70.8983,
+      "lon": 27.232,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 0,
+      "last_update": "2026-12-20 15:06:54.9386983 +0000 UTC"
+    },
+    {
+      "mmsi": "273429690",
+      "name": "GESPER",
+      "lat": 59.7467,
+      "lon": 28.429,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 0,
+      "last_update": "2026-12-20 15:07:14.653863803 +0000 UTC"
     },
     {
       "mmsi": "257555800",
@@ -62,151 +72,143 @@
       "sog": 102.3,
       "cog": 360,
       "nav_status": 0,
-      "last_update": "2026-12-20 08:44:22.008291503 +0000 UTC"
-    },
-    {
-      "mmsi": "257070800",
-      "name": "ALEA OF LOFOTEN",
-      "lat": 68.2418,
-      "lon": 14.5859,
-      "sog": 102.3,
-      "cog": 360,
-      "nav_status": 0,
-      "last_update": "2026-12-20 08:44:27.205546613 +0000 UTC"
+      "last_update": "2026-12-20 15:07:20.070744793 +0000 UTC"
     },
     {
       "mmsi": "257952800",
       "name": "LAKSEN",
       "lat": 67.2411,
-      "lon": 15.4116,
+      "lon": 15.4118,
       "sog": 102.3,
       "cog": 360,
       "nav_status": 5,
-      "last_update": "2026-12-20 08:44:34.532549779 +0000 UTC"
+      "last_update": "2026-12-20 15:07:24.137964337 +0000 UTC"
+    },
+    {
+      "mmsi": "258270500",
+      "name": "SALMAR NORD 1",
+      "lat": 69.4755,
+      "lon": 17.5519,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 5,
+      "last_update": "2026-12-20 15:07:24.993397578 +0000 UTC"
     },
     {
       "mmsi": "273253530",
       "name": "RATNIK",
-      "lat": 60.4612,
-      "lon": 27.8606,
+      "lat": 60.4845,
+      "lon": 28.0519,
       "sog": 102.2,
-      "cog": 170.3,
+      "cog": 349.3,
       "nav_status": 5,
-      "last_update": "2026-12-20 08:44:15.718346493 +0000 UTC",
+      "last_update": "2026-12-20 15:06:31.71259823 +0000 UTC",
       "ship_type": 52,
       "destination": "VYSOTSK"
     },
     {
+      "mmsi": "258999000",
+      "name": "FJORDBRIS",
+      "lat": 59.8632,
+      "lon": 5.2416,
+      "sog": 34,
+      "cog": 149.8,
+      "nav_status": 0,
+      "last_update": "2026-12-20 15:07:17.929228625 +0000 UTC"
+    },
+    {
+      "mmsi": "258177000",
+      "name": "FJORDALDEN",
+      "lat": 61.8299,
+      "lon": 5.2388,
+      "sog": 33.9,
+      "cog": 247.4,
+      "nav_status": 0,
+      "last_update": "2026-12-20 15:06:46.728178869 +0000 UTC"
+    },
+    {
       "mmsi": "258352500",
       "name": "ADMIRALEN",
-      "lat": 59.7654,
-      "lon": 5.8707,
-      "sog": 32.2,
-      "cog": 313.7,
+      "lat": 60.3772,
+      "lon": 5.1726,
+      "sog": 33.3,
+      "cog": 39.8,
       "nav_status": 0,
-      "last_update": "2026-12-20 08:44:31.456771085 +0000 UTC"
+      "last_update": "2026-12-20 15:07:08.706910515 +0000 UTC"
     },
     {
-      "mmsi": "257132460",
-      "name": "DOSAREN",
-      "lat": 61.3477,
-      "lon": 5.2048,
-      "sog": 29.2,
-      "cog": 240,
+      "mmsi": "259479000",
+      "name": "TEISTEN",
+      "lat": 59.782,
+      "lon": 5.5317,
+      "sog": 31.9,
+      "cog": 253.7,
       "nav_status": 0,
-      "last_update": "2026-12-20 08:43:41.815477552 +0000 UTC"
+      "last_update": "2026-12-20 15:07:09.780377704 +0000 UTC"
     },
     {
-      "mmsi": "257095920",
-      "name": "FJORDJARL",
-      "lat": 69.8287,
-      "lon": 19.5833,
-      "sog": 25.9,
-      "cog": 69.2,
+      "mmsi": "259189000",
+      "name": "VALDEROEY",
+      "lat": 62.4077,
+      "lon": 6.0403,
+      "sog": 30.6,
+      "cog": 2.9,
       "nav_status": 0,
-      "last_update": "2026-12-20 08:44:38.637495107 +0000 UTC"
+      "last_update": "2026-12-20 15:06:59.376849745 +0000 UTC"
     },
     {
-      "mmsi": "258289500",
-      "name": "FJORDGLIMT",
-      "lat": 63.4963,
-      "lon": 10.3067,
-      "sog": 24.9,
-      "cog": 332.6,
+      "mmsi": "257089390",
+      "name": "FJORDPRINSEN",
+      "lat": 69.5456,
+      "lon": 18.6344,
+      "sog": 30.4,
+      "cog": 250.7,
       "nav_status": 0,
-      "last_update": "2026-12-20 08:43:41.826467548 +0000 UTC"
+      "last_update": "2026-12-20 15:07:09.730662051 +0000 UTC"
     },
     {
-      "mmsi": "257074870",
-      "name": "GABRIELE",
-      "lat": 69.7937,
-      "lon": 19.3579,
-      "sog": 23.4,
-      "cog": 69.2,
+      "mmsi": "258127000",
+      "name": "LOPPOEY",
+      "ship_type": 40,
+      "destination": "RUTE 320",
+      "lat": 70.6184,
+      "lon": 23.3324,
+      "sog": 27.1,
+      "cog": 41.5,
       "nav_status": 0,
-      "last_update": "2026-12-20 08:44:03.477448459 +0000 UTC"
+      "last_update": "2026-12-20 15:07:18.97210988 +0000 UTC"
     },
     {
-      "mmsi": "257827700",
-      "name": "FOSNA TRITON",
-      "lat": 65.272,
-      "lon": 11.9512,
-      "sog": 23.3,
-      "cog": 205.6,
-      "nav_status": 15,
-      "last_update": "2026-12-20 08:43:42.638957378 +0000 UTC",
-      "ship_type": 34,
-      "destination": "-"
+      "mmsi": "259026700",
+      "name": "FJORDSTROEM",
+      "lat": 67.1479,
+      "lon": 14.0404,
+      "sog": 27,
+      "cog": 16.2,
+      "nav_status": 0,
+      "last_update": "2026-12-20 15:06:43.919388601 +0000 UTC"
     },
     {
-      "mmsi": "257136050",
-      "name": "LOS 138",
-      "lat": 70.0833,
-      "lon": 20.1139,
-      "sog": 23.3,
-      "cog": 214.4,
+      "mmsi": "259004130",
+      "name": "HOLLENDAREN",
+      "ship_type": 40,
+      "destination": "HAVOYSUND",
+      "lat": 71.0328,
+      "lon": 24.4127,
+      "sog": 26.5,
+      "cog": 308,
       "nav_status": 0,
-      "last_update": "2026-12-20 08:44:02.407983183 +0000 UTC"
+      "last_update": "2026-12-20 15:07:00.6405507 +0000 UTC"
     },
     {
-      "mmsi": "258092000",
-      "name": "SUPERSPEED 2",
-      "lat": 57.8148,
-      "lon": 9.0813,
-      "sog": 23.2,
-      "cog": 111.7,
-      "nav_status": 0,
-      "last_update": "2026-12-20 08:44:34.516441291 +0000 UTC"
-    },
-    {
-      "mmsi": "258266500",
-      "name": "HELGOY CRUISE",
-      "lat": 69.9799,
-      "lon": 20.2763,
-      "sog": 22.7,
-      "cog": 88.4,
-      "nav_status": 0,
-      "last_update": "2026-12-20 08:43:53.145732518 +0000 UTC"
-    },
-    {
-      "mmsi": "276829000",
-      "name": "MEGASTAR",
-      "lat": 59.5748,
-      "lon": 24.7033,
-      "sog": 22.5,
-      "cog": 340.5,
-      "nav_status": 0,
-      "last_update": "2026-12-20 08:44:27.313591436 +0000 UTC"
-    },
-    {
-      "mmsi": "257560900",
-      "name": "HELGOEY EXPRESS",
-      "lat": 69.9316,
-      "lon": 20.0679,
-      "sog": 22.3,
-      "cog": 50.5,
-      "nav_status": 0,
-      "last_update": "2026-12-20 08:44:25.080930123 +0000 UTC"
+      "mmsi": "258088000",
+      "name": "BRAGE",
+      "lat": 70.0207,
+      "lon": 20.631,
+      "sog": 26,
+      "cog": 64.7,
+      "nav_status": 9,
+      "last_update": "2026-12-20 15:07:08.702789408 +0000 UTC"
     }
   ]
 }
