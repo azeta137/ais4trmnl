@@ -1,76 +1,178 @@
 {
-  "updated_at": "2026-12-20T22:49:29Z",
-  "count": 2622,
+  "updated_at": "2026-12-21T01:54:23Z",
+  "count": 2663,
   "vessels": [
     {
-      "mmsi": "258004560",
-      "name": "SPIRO SURVEYOR",
-      "lat": 58.9941,
-      "lon": 9.6788,
+      "mmsi": "249122000",
+      "name": "AMBER II",
+      "lat": 38.3842,
+      "lon": 26.1502,
+      "sog": 102.3,
+      "cog": 287.1,
+      "nav_status": 15,
+      "last_update": "2026-12-21 01:53:10.889784658 +0000 UTC"
+    },
+    {
+      "mmsi": "244850108",
+      "name": "RIO GRANDE",
+      "lat": 52.4563,
+      "lon": 5.8234,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 5,
+      "last_update": "2026-12-21 01:53:11.712138109 +0000 UTC"
+    },
+    {
+      "mmsi": "368410790",
+      "name": "HARBOR CHARGER",
+      "lat": 40.6934,
+      "lon": -74.0148,
       "sog": 102.3,
       "cog": 360,
       "nav_status": 0,
-      "last_update": "2026-12-20 22:48:18.327177473 +0000 UTC"
+      "last_update": "2026-12-21 01:53:15.221425137 +0000 UTC"
     },
     {
-      "mmsi": "244060365",
-      "name": "KNRM ARBOR VITAE",
-      "lat": 53.4088,
-      "lon": 6.1974,
+      "mmsi": "477996369",
+      "name": "HYDRO1",
+      "lat": 22.3029,
+      "lon": 114.1259,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 15,
+      "last_update": "2026-12-21 01:53:19.993911953 +0000 UTC",
+      "ship_type": 99,
+      "destination": ""
+    },
+    {
+      "mmsi": "244730564",
+      "name": "WADDENZEE II",
+      "lat": 53.1744,
+      "lon": 5.4509,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 5,
+      "last_update": "2026-12-21 01:53:26.099929718 +0000 UTC"
+    },
+    {
+      "mmsi": "316014014",
+      "name": "TAKAYA",
+      "lat": 49.2863,
+      "lon": -123.1004,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 15,
+      "last_update": "2026-12-21 01:53:29.105413759 +0000 UTC"
+    },
+    {
+      "mmsi": "244615506",
+      "name": "ZUID-HOLLAND-ZUID",
+      "lat": 51.8,
+      "lon": 4.6394,
       "sog": 102.3,
       "cog": 360,
       "nav_status": 0,
-      "last_update": "2026-12-20 22:48:20.706120917 +0000 UTC"
+      "last_update": "2026-12-21 01:53:29.587230256 +0000 UTC"
     },
     {
-      "mmsi": "273362790",
-      "name": "LOOKMAN",
-      "lat": 59.8867,
-      "lon": 30.1874,
+      "mmsi": "314204000",
+      "name": "GOLD TIDE",
+      "lat": 60.121,
+      "lon": 27.4819,
       "sog": 102.3,
       "cog": 360,
       "nav_status": 0,
-      "last_update": "2026-12-20 22:48:25.47525695 +0000 UTC"
+      "last_update": "2026-12-21 01:53:30.567875044 +0000 UTC"
     },
     {
-      "mmsi": "219000962",
-      "name": "BERTHA K",
-      "lat": 57.0514,
-      "lon": 9.9222,
+      "mmsi": "367745820",
+      "name": "COOPER MORAN",
+      "lat": 32.1269,
+      "lon": -81.1366,
       "sog": 102.3,
       "cog": 360,
       "nav_status": 0,
-      "last_update": "2026-12-20 22:48:26.533457442 +0000 UTC"
+      "last_update": "2026-12-21 01:53:36.571198702 +0000 UTC"
     },
     {
-      "mmsi": "244108000",
-      "name": "ZK46 ZEEMEEUW",
-      "lat": 53.3352,
-      "lon": 6.3029,
+      "mmsi": "338329000",
+      "name": "KINGS POINT",
+      "lat": 39.2435,
+      "lon": -76.5703,
       "sog": 102.3,
       "cog": 360,
       "nav_status": 0,
-      "last_update": "2026-12-20 22:48:37.042410328 +0000 UTC"
+      "last_update": "2026-12-21 01:53:38.071198444 +0000 UTC"
     },
     {
-      "mmsi": "352002448",
-      "name": "LYNUX INNOVATION",
-      "lat": -2.1306,
-      "lon": 104.9835,
+      "mmsi": "341891001",
+      "name": "ASENA",
+      "lat": 40.8421,
+      "lon": 29.2633,
       "sog": 102.3,
       "cog": 360,
-      "nav_status": 1,
-      "last_update": "2026-12-20 22:48:38.162657385 +0000 UTC"
+      "nav_status": 5,
+      "last_update": "2026-12-21 01:53:44.123325028 +0000 UTC"
     },
     {
-      "mmsi": "368368350",
-      "name": "BREEZY DAY",
-      "lat": 26.0928,
-      "lon": -80.1745,
+      "mmsi": "257070800",
+      "name": "ALEA OF LOFOTEN",
+      "lat": 68.2418,
+      "lon": 14.586,
       "sog": 102.3,
       "cog": 360,
       "nav_status": 0,
-      "last_update": "2026-12-20 22:48:39.115493623 +0000 UTC"
+      "last_update": "2026-12-21 01:53:47.511715092 +0000 UTC"
+    },
+    {
+      "mmsi": "512004996",
+      "name": "WAKATERE",
+      "lat": -36.8432,
+      "lon": 174.776,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 9,
+      "last_update": "2026-12-21 01:53:51.13523068 +0000 UTC"
+    },
+    {
+      "mmsi": "235034368",
+      "name": "MULTI-SURVEY 4",
+      "lat": 51.9774,
+      "lon": 4.1219,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 0,
+      "last_update": "2026-12-21 01:53:51.198028009 +0000 UTC"
+    },
+    {
+      "mmsi": "244710626",
+      "name": "BENCKES",
+      "lat": 52.0095,
+      "lon": 5.1064,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 0,
+      "last_update": "2026-12-21 01:53:59.01138605 +0000 UTC"
+    },
+    {
+      "mmsi": "235054653",
+      "name": "CATHARINA OF LADRAM",
+      "lat": 50.3993,
+      "lon": -3.5116,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 7,
+      "last_update": "2026-12-21 01:54:00.966689999 +0000 UTC"
+    },
+    {
+      "mmsi": "247130800",
+      "name": "SVEZIA",
+      "lat": 44.4115,
+      "lon": 8.9202,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 5,
+      "last_update": "2026-12-21 01:54:01.232873456 +0000 UTC"
     },
     {
       "mmsi": "257555800",
@@ -80,127 +182,27 @@
       "sog": 102.3,
       "cog": 360,
       "nav_status": 0,
-      "last_update": "2026-12-20 22:48:39.882120438 +0000 UTC"
+      "last_update": "2026-12-21 01:54:01.412615304 +0000 UTC"
     },
     {
-      "mmsi": "428009093",
-      "name": "NIR N",
-      "lat": 32.8738,
-      "lon": 34.7736,
+      "mmsi": "538010780",
+      "name": "PETROBRAS 83",
+      "lat": 1.2596,
+      "lon": 103.6089,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 3,
+      "last_update": "2026-12-21 01:54:02.700234854 +0000 UTC"
+    },
+    {
+      "mmsi": "258004560",
+      "name": "SPIRO SURVEYOR",
+      "lat": 58.9941,
+      "lon": 9.6788,
       "sog": 102.3,
       "cog": 360,
       "nav_status": 0,
-      "last_update": "2026-12-20 22:48:41.00235077 +0000 UTC"
-    },
-    {
-      "mmsi": "244003316",
-      "name": "NB1 WATERBUFFEL",
-      "lat": 52.3995,
-      "lon": 4.8999,
-      "sog": 102.3,
-      "cog": 360,
-      "nav_status": 0,
-      "last_update": "2026-12-20 22:48:51.17238692 +0000 UTC"
-    },
-    {
-      "mmsi": "244374235",
-      "name": "NT 11 WATERTRAPPER",
-      "lat": 52.3996,
-      "lon": 4.8999,
-      "sog": 102.3,
-      "cog": 360,
-      "nav_status": 5,
-      "last_update": "2026-12-20 22:48:57.115199282 +0000 UTC"
-    },
-    {
-      "mmsi": "111219512",
-      "name": "",
-      "lat": 55.1765,
-      "lon": 9.2543,
-      "sog": 102.2,
-      "cog": 110,
-      "nav_status": 0,
-      "last_update": "2026-12-20 22:48:42.466242851 +0000 UTC"
-    },
-    {
-      "mmsi": "630001188",
-      "name": "LORIS",
-      "lat": 59.8867,
-      "lon": 30.5557,
-      "sog": 64.1,
-      "cog": 351.9,
-      "nav_status": 5,
-      "last_update": "2026-12-20 22:48:57.704085736 +0000 UTC"
-    },
-    {
-      "mmsi": "228008600",
-      "name": "CORAIL EXPRESS",
-      "lat": 15.3474,
-      "lon": -61.4433,
-      "sog": 25.7,
-      "cog": 343.4,
-      "nav_status": 0,
-      "last_update": "2026-12-20 22:48:55.508664871 +0000 UTC"
-    },
-    {
-      "mmsi": "244860670",
-      "name": "MSTX 9",
-      "lat": 51.9047,
-      "lon": 4.4813,
-      "sog": 22.9,
-      "cog": 326.6,
-      "nav_status": 0,
-      "last_update": "2026-12-20 22:49:15.010940304 +0000 UTC"
-    },
-    {
-      "mmsi": "247132400",
-      "name": "MOBY AKI",
-      "lat": 41.4332,
-      "lon": 9.4378,
-      "sog": 22.5,
-      "cog": 30,
-      "nav_status": 0,
-      "last_update": "2026-12-20 22:48:19.015285602 +0000 UTC"
-    },
-    {
-      "mmsi": "224588000",
-      "name": "CIUDAD DE PALMA",
-      "lat": 41.1784,
-      "lon": 2.1465,
-      "sog": 21.7,
-      "cog": 242.4,
-      "nav_status": 0,
-      "last_update": "2026-12-20 22:48:19.97606465 +0000 UTC"
-    },
-    {
-      "mmsi": "235667000",
-      "name": "STENA ADVENTURER",
-      "lat": 53.3438,
-      "lon": -5.982,
-      "sog": 20.5,
-      "cog": 288.9,
-      "nav_status": 0,
-      "last_update": "2026-12-20 22:49:03.62194906 +0000 UTC"
-    },
-    {
-      "mmsi": "209262000",
-      "name": "ASTERION II",
-      "lat": 36.9724,
-      "lon": 24.4724,
-      "sog": 20.4,
-      "cog": 128.1,
-      "nav_status": 0,
-      "last_update": "2026-12-20 22:48:30.078375961 +0000 UTC"
-    },
-    {
-      "mmsi": "310812000",
-      "name": "DISCOVERY PRINCESS",
-      "lat": 27.1901,
-      "lon": -115.0239,
-      "sog": 20.1,
-      "cog": 139.9,
-      "nav_status": 0,
-      "last_update": "2026-12-20 22:48:32.361448151 +0000 UTC"
+      "last_update": "2026-12-21 01:54:09.266714406 +0000 UTC"
     }
   ]
 }
