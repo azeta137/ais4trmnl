@@ -1,5 +1,208 @@
 {
-  "updated_at": "2026-12-26T14:17:29Z",
-  "count": 0,
-  "vessels": []
+  "updated_at": "2026-12-26T18:58:30Z",
+  "count": 2086,
+  "vessels": [
+    {
+      "mmsi": "257863000",
+      "name": "ROSESUND",
+      "ship_type": 60,
+      "destination": "BLOMVAAG",
+      "lat": 60.5311,
+      "lon": 4.8787,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 0,
+      "last_update": "2026-12-26 18:58:01.906875037 +0000 UTC"
+    },
+    {
+      "mmsi": "477856900",
+      "name": "AAI PRELUDE",
+      "lat": 59.84,
+      "lon": 25.8514,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 1,
+      "last_update": "2026-12-26 18:57:37.999592903 +0000 UTC"
+    },
+    {
+      "mmsi": "258004560",
+      "name": "SPIRO SURVEYOR",
+      "lat": 58.9941,
+      "lon": 9.6787,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 0,
+      "last_update": "2026-12-26 18:57:39.061826512 +0000 UTC"
+    },
+    {
+      "mmsi": "259028270",
+      "name": "MAROSUND",
+      "lat": 70.8979,
+      "lon": 27.2273,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 0,
+      "last_update": "2026-12-26 18:57:45.333479053 +0000 UTC"
+    },
+    {
+      "mmsi": "258270500",
+      "name": "SALMAR NORD 1",
+      "lat": 69.4897,
+      "lon": 17.4902,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 5,
+      "last_update": "2026-12-26 18:57:53.987101668 +0000 UTC"
+    },
+    {
+      "mmsi": "257092400",
+      "name": "LAKSFRAKT",
+      "lat": 62.8845,
+      "lon": 6.9639,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 5,
+      "last_update": "2026-12-26 18:57:57.04456786 +0000 UTC"
+    },
+    {
+      "mmsi": "259473000",
+      "name": "BERGEN KREDS",
+      "lat": 59.6071,
+      "lon": 5.2313,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 5,
+      "last_update": "2026-12-26 18:58:16.182876934 +0000 UTC"
+    },
+    {
+      "mmsi": "257070800",
+      "name": "ALEA OF LOFOTEN",
+      "lat": 68.2418,
+      "lon": 14.586,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 0,
+      "last_update": "2026-12-26 18:58:27.795896789 +0000 UTC"
+    },
+    {
+      "mmsi": "273253530",
+      "name": "RATNIK",
+      "lat": 60.4308,
+      "lon": 27.9153,
+      "sog": 102.2,
+      "cog": 120.9,
+      "nav_status": 5,
+      "last_update": "2026-12-26 18:58:09.630780137 +0000 UTC"
+    },
+    {
+      "mmsi": "257433290",
+      "name": "SUNNFJORD",
+      "lat": 60.4776,
+      "lon": 5.2501,
+      "sog": 33.9,
+      "cog": 172.7,
+      "nav_status": 0,
+      "last_update": "2026-12-26 18:58:04.158473032 +0000 UTC"
+    },
+    {
+      "mmsi": "257089390",
+      "name": "FJORDPRINSEN",
+      "lat": 68.9284,
+      "lon": 17.1059,
+      "sog": 32.9,
+      "cog": 67.5,
+      "nav_status": 0,
+      "last_update": "2026-12-26 18:58:04.142053976 +0000 UTC"
+    },
+    {
+      "mmsi": "257473000",
+      "name": "RYGERSOL",
+      "lat": 60.4989,
+      "lon": 5.256,
+      "sog": 32,
+      "cog": 191.6,
+      "nav_status": 0,
+      "last_update": "2026-12-26 18:58:15.139145536 +0000 UTC"
+    },
+    {
+      "mmsi": "259479000",
+      "name": "TEISTEN",
+      "lat": 59.8702,
+      "lon": 5.2322,
+      "sog": 31.5,
+      "cog": 153.6,
+      "nav_status": 0,
+      "last_update": "2026-12-26 18:58:07.36110515 +0000 UTC"
+    },
+    {
+      "mmsi": "258349000",
+      "name": "JERNOY",
+      "lat": 67.6882,
+      "lon": 14.7168,
+      "sog": 31.4,
+      "cog": 9.3,
+      "nav_status": 0,
+      "last_update": "2026-12-26 18:58:25.649925182 +0000 UTC"
+    },
+    {
+      "mmsi": "257175000",
+      "name": "RYGERFONN",
+      "lat": 60.1494,
+      "lon": 5.536,
+      "sog": 30.3,
+      "cog": 132.6,
+      "nav_status": 0,
+      "last_update": "2026-12-26 18:57:30.62345805 +0000 UTC"
+    },
+    {
+      "mmsi": "257003720",
+      "name": "LIV GRANNES",
+      "lat": 65.9432,
+      "lon": 12.146,
+      "sog": 27.7,
+      "cog": 279.7,
+      "nav_status": 0,
+      "last_update": "2026-12-26 18:57:34.246673167 +0000 UTC"
+    },
+    {
+      "mmsi": "258593000",
+      "name": "FJORDDROTT",
+      "lat": 61.1274,
+      "lon": 6.1904,
+      "sog": 27.4,
+      "cog": 103.4,
+      "nav_status": 0,
+      "last_update": "2026-12-26 18:58:25.876169956 +0000 UTC"
+    },
+    {
+      "mmsi": "258063000",
+      "name": "HELGOEY GLIMT",
+      "lat": 59.2343,
+      "lon": 5.8652,
+      "sog": 26.3,
+      "cog": 219.4,
+      "nav_status": 0,
+      "last_update": "2026-12-26 18:58:10.198961754 +0000 UTC"
+    },
+    {
+      "mmsi": "257300000",
+      "name": "LOS 132",
+      "lat": 61.7075,
+      "lon": 4.9015,
+      "sog": 23.6,
+      "cog": 317.7,
+      "nav_status": 0,
+      "last_update": "2026-12-26 18:58:17.339158058 +0000 UTC"
+    },
+    {
+      "mmsi": "259030580",
+      "name": "NAMDALINGEN",
+      "lat": 64.6578,
+      "lon": 11.1324,
+      "sog": 23.3,
+      "cog": 334.8,
+      "nav_status": 0,
+      "last_update": "2026-12-26 18:58:26.064208116 +0000 UTC"
+    }
+  ]
 }
