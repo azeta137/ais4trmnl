@@ -1,36 +1,26 @@
 {
-  "updated_at": "2026-12-27T02:20:55Z",
-  "count": 2073,
+  "updated_at": "2026-12-27T09:05:27Z",
+  "count": 2134,
   "vessels": [
-    {
-      "mmsi": "257952800",
-      "name": "LAKSEN",
-      "lat": 67.2411,
-      "lon": 15.4118,
-      "sog": 102.3,
-      "cog": 360,
-      "nav_status": 5,
-      "last_update": "2026-12-27 02:19:54.951960387 +0000 UTC"
-    },
     {
       "mmsi": "257070800",
       "name": "ALEA OF LOFOTEN",
-      "lat": 68.2418,
-      "lon": 14.5859,
+      "lat": 68.2339,
+      "lon": 14.5698,
       "sog": 102.3,
       "cog": 360,
       "nav_status": 0,
-      "last_update": "2026-12-27 02:20:26.439412035 +0000 UTC"
+      "last_update": "2026-12-27 09:04:18.645818881 +0000 UTC"
     },
     {
-      "mmsi": "273429690",
-      "name": "GESPER",
-      "lat": 59.7385,
-      "lon": 28.427,
+      "mmsi": "259473000",
+      "name": "BERGEN KREDS",
+      "lat": 59.6071,
+      "lon": 5.2313,
       "sog": 102.3,
       "cog": 360,
-      "nav_status": 0,
-      "last_update": "2026-12-27 02:20:37.62232246 +0000 UTC"
+      "nav_status": 5,
+      "last_update": "2026-12-27 09:04:21.814203997 +0000 UTC"
     },
     {
       "mmsi": "258004560",
@@ -40,7 +30,19 @@
       "sog": 102.3,
       "cog": 360,
       "nav_status": 0,
-      "last_update": "2026-12-27 02:20:38.757424204 +0000 UTC"
+      "last_update": "2026-12-27 09:04:27.870216751 +0000 UTC"
+    },
+    {
+      "mmsi": "257820700",
+      "name": "VIKNAVAERINGEN",
+      "lat": 64.9023,
+      "lon": 11.2569,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 0,
+      "last_update": "2026-12-27 09:04:28.847034957 +0000 UTC",
+      "ship_type": 79,
+      "destination": "SBH FISHFARMS"
     },
     {
       "mmsi": "257092400",
@@ -50,7 +52,7 @@
       "sog": 102.3,
       "cog": 360,
       "nav_status": 5,
-      "last_update": "2026-12-27 02:20:48.124446477 +0000 UTC"
+      "last_update": "2026-12-27 09:04:38.074973643 +0000 UTC"
     },
     {
       "mmsi": "257863000",
@@ -60,153 +62,157 @@
       "sog": 102.3,
       "cog": 360,
       "nav_status": 0,
-      "last_update": "2026-12-27 02:20:52.159678671 +0000 UTC"
+      "last_update": "2026-12-27 09:04:41.236920377 +0000 UTC"
+    },
+    {
+      "mmsi": "259028270",
+      "name": "MAROSUND",
+      "ship_type": 70,
+      "destination": "LAKSEFJORDEN",
+      "lat": 70.7765,
+      "lon": 27.219,
+      "sog": 102.3,
+      "cog": 360,
+      "nav_status": 0,
+      "last_update": "2026-12-27 09:04:54.756336729 +0000 UTC"
     },
     {
       "mmsi": "258270500",
       "name": "SALMAR NORD 1",
-      "lat": 69.4898,
+      "ship_type": 99,
+      "destination": "LAVOLLSFJORD",
+      "lat": 69.4897,
       "lon": 17.4903,
       "sog": 102.3,
       "cog": 360,
       "nav_status": 5,
-      "last_update": "2026-12-27 02:20:54.25918621 +0000 UTC"
+      "last_update": "2026-12-27 09:05:04.092452048 +0000 UTC"
     },
     {
-      "mmsi": "273253530",
-      "name": "RATNIK",
-      "lat": 60.4459,
-      "lon": 28.6279,
-      "sog": 102.2,
-      "cog": 55.6,
+      "mmsi": "257952800",
+      "name": "LAKSEN",
+      "lat": 67.2411,
+      "lon": 15.4118,
+      "sog": 102.3,
+      "cog": 360,
       "nav_status": 5,
-      "last_update": "2026-12-27 02:20:04.52165616 +0000 UTC"
+      "last_update": "2026-12-27 09:05:04.097870229 +0000 UTC"
     },
     {
-      "mmsi": "371950000",
-      "name": "MIKHAIL DUDIN",
-      "ship_type": 9,
-      "destination": "FRDKK",
-      "lat": 57.662,
-      "lon": 32.5276,
-      "sog": 75.6,
-      "cog": 123.4,
+      "mmsi": "273435680",
+      "name": "RUSICH",
+      "lat": 57.6709,
+      "lon": 32.5266,
+      "sog": 78.8,
+      "cog": 305,
       "nav_status": 0,
-      "last_update": "2026-12-27 02:20:17.185434333 +0000 UTC"
+      "last_update": "2026-12-27 09:04:59.077420549 +0000 UTC"
     },
     {
-      "mmsi": "273345030",
-      "name": "OPHELIA",
-      "lat": 57.6631,
-      "lon": 32.5242,
-      "sog": 75.6,
-      "cog": 139.6,
-      "nav_status": 1,
-      "last_update": "2026-12-27 02:20:09.45665221 +0000 UTC"
+      "mmsi": "273434680",
+      "name": "VYATICH",
+      "lat": 57.6655,
+      "lon": 32.536,
+      "sog": 75.5,
+      "cog": 0.3,
+      "nav_status": 5,
+      "last_update": "2026-12-27 09:04:36.142051081 +0000 UTC"
     },
     {
-      "mmsi": "257298000",
-      "name": "LOS 130",
-      "lat": 66.0871,
-      "lon": 12.6986,
-      "sog": 25.4,
-      "cog": 36.5,
+      "mmsi": "273348430",
+      "name": "TRUVOR",
+      "lat": 57.6685,
+      "lon": 32.5331,
+      "sog": 75.4,
+      "cog": 317,
       "nav_status": 0,
-      "last_update": "2026-12-27 02:20:15.174364085 +0000 UTC"
+      "last_update": "2026-12-27 09:04:46.43485 +0000 UTC"
     },
     {
-      "mmsi": "257125770",
-      "name": "THEA JENSEN",
-      "lat": 70.3882,
-      "lon": 22.5678,
+      "mmsi": "258352500",
+      "name": "ADMIRALEN",
+      "lat": 59.8145,
+      "lon": 5.6605,
+      "sog": 29.8,
+      "cog": 226.8,
+      "nav_status": 9,
+      "last_update": "2026-12-27 09:04:57.9038624 +0000 UTC"
+    },
+    {
+      "mmsi": "257047000",
+      "name": "EYR YTTERHOLMEN",
+      "lat": 66.0375,
+      "lon": 12.4763,
+      "sog": 27.4,
+      "cog": 62,
+      "nav_status": 0,
+      "last_update": "2026-12-27 09:04:33.213642604 +0000 UTC"
+    },
+    {
+      "mmsi": "259490000",
+      "name": "SUPERSPEED 1",
+      "lat": 58.4064,
+      "lon": 10.0502,
+      "sog": 27.1,
+      "cog": 5,
+      "nav_status": 0,
+      "last_update": "2026-12-27 09:05:08.261852267 +0000 UTC"
+    },
+    {
+      "mmsi": "258289500",
+      "name": "FJORDGLIMT",
+      "lat": 63.5391,
+      "lon": 10.2471,
+      "sog": 24.5,
+      "cog": 147.5,
+      "nav_status": 0,
+      "last_update": "2026-12-27 09:04:21.83837712 +0000 UTC",
+      "ship_type": 40,
+      "destination": "TRONDHEIM-VANVIKAN"
+    },
+    {
+      "mmsi": "258424000",
+      "name": "FJORDFART",
+      "lat": 59.0734,
+      "lon": 5.8522,
+      "sog": 24,
+      "cog": 188.2,
+      "nav_status": 0,
+      "last_update": "2026-12-27 09:04:29.956084107 +0000 UTC"
+    },
+    {
+      "mmsi": "257884900",
+      "name": "RYGERKATT",
+      "lat": 60.523,
+      "lon": 5.278,
+      "sog": 23.2,
+      "cog": 47.2,
+      "nav_status": 0,
+      "last_update": "2026-12-27 09:04:43.334468317 +0000 UTC"
+    },
+    {
+      "mmsi": "276829000",
+      "name": "MEGASTAR",
+      "lat": 59.9112,
+      "lon": 24.8559,
       "sog": 22.7,
-      "cog": 250.5,
+      "cog": 199.1,
       "nav_status": 0,
-      "last_update": "2026-12-27 02:20:38.72265853 +0000 UTC"
+      "last_update": "2026-12-27 09:04:29.434049327 +0000 UTC",
+      "ship_type": 60,
+      "destination": "EEVAN-FIHEL"
     },
     {
-      "mmsi": "230184000",
-      "name": "SILJA SERENADE",
-      "lat": 59.5866,
-      "lon": 22.462,
-      "sog": 19.9,
-      "cog": 79.6,
+      "mmsi": "258266500",
+      "name": "HELGOY CRUISE",
+      "ship_type": 40,
+      "destination": "HO HO HO GOD JUL",
+      "lat": 69.9333,
+      "lon": 20.6335,
+      "sog": 21.2,
+      "cog": 96,
       "nav_status": 0,
-      "last_update": "2026-12-27 02:20:04.967639799 +0000 UTC"
-    },
-    {
-      "mmsi": "257086980",
-      "name": "MASKULIN",
-      "lat": 60.8149,
-      "lon": 4.97,
-      "sog": 19.6,
-      "cog": 129.1,
-      "nav_status": 0,
-      "last_update": "2026-12-27 02:20:03.90526252 +0000 UTC"
-    },
-    {
-      "mmsi": "219347000",
-      "name": "STAVANGERFJORD",
-      "lat": 57.8684,
-      "lon": 7.6021,
-      "sog": 19.6,
-      "cog": 99.2,
-      "nav_status": 0,
-      "last_update": "2026-12-27 02:20:34.837711301 +0000 UTC"
-    },
-    {
-      "mmsi": "311001035",
-      "name": "BALTIC LADY",
-      "ship_type": 70,
-      "destination": "NL RTM >> RU ARH",
-      "lat": 68.4362,
-      "lon": 11.026,
-      "sog": 19.2,
-      "cog": 46,
-      "nav_status": 0,
-      "last_update": "2026-12-27 02:20:40.041420974 +0000 UTC"
-    },
-    {
-      "mmsi": "265039000",
-      "name": "BALTIC ENABLER",
-      "lat": 60.2871,
-      "lon": 18.9998,
-      "sog": 18.9,
-      "cog": 184.3,
-      "nav_status": 0,
-      "last_update": "2026-12-27 02:20:06.597646059 +0000 UTC"
-    },
-    {
-      "mmsi": "230041000",
-      "name": "VIKING GLORY",
-      "lat": 60.0799,
-      "lon": 20.8257,
-      "sog": 18.8,
-      "cog": 104.5,
-      "nav_status": 0,
-      "last_update": "2026-12-27 02:20:11.889979199 +0000 UTC"
-    },
-    {
-      "mmsi": "209356000",
-      "name": "BORIS DAVYDOV",
-      "lat": 60.4502,
-      "lon": 4.1752,
-      "sog": 18.3,
-      "cog": 340.5,
-      "nav_status": 0,
-      "last_update": "2026-12-27 02:20:27.540602615 +0000 UTC",
-      "ship_type": 84,
-      "destination": "FOR ORDERS"
-    },
-    {
-      "mmsi": "219348000",
-      "name": "BERGENSFJORD",
-      "lat": 58.1869,
-      "lon": 6.3011,
-      "sog": 18.2,
-      "cog": 313.2,
-      "nav_status": 5,
-      "last_update": "2026-12-27 02:19:58.640573646 +0000 UTC"
+      "last_update": "2026-12-27 09:05:04.031663194 +0000 UTC"
     }
   ]
 }
